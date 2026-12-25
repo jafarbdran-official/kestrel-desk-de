@@ -1,0 +1,105 @@
+{
+ "lang": "de",
+ "dir": "ltr",
+ "name": "Jafar Bdran",
+ "tagline": "TECHNIK & CYBERSICHERHEIT",
+ "author": "Jafar Bdran",
+ "origin": "https://de-news.jafarbdran.com",
+ "desc": "Nachrichten zu Cybersicherheit und Technik: Angriffe, Schwachstellen, Datenlecks und Datenschutz, von Journalist Jafar Bdran.",
+ "nav": [
+  "Technik",
+  "Datenlecks",
+  "Ransomware",
+  "Unternehmenssicherheit",
+  "Datenschutz",
+  "Schwachstellen",
+  "Geräte"
+ ],
+ "sections": {
+  "Technik": [
+   "tech-news",
+   "Was sich in der Technik bewegt: Plattformen, Unternehmen und Entscheidungen, die Nutzer erreichen."
+  ],
+  "Datenlecks": [
+   "data-leaks",
+   "Angriffe und Lecks, die Daten von Menschen betrafen: was abfloss, wer es einräumte und was weiterhin unbestätigt ist."
+  ],
+  "Ransomware": [
+   "ransomware",
+   "Erpressergruppen und ihre Opfer: wer zahlte, wer sich weigerte und was eine offizielle Erklärung wirklich sagt."
+  ],
+  "Unternehmenssicherheit": [
+   "corporate-security",
+   "Vorfälle, die bei einem einzigen Dienstleister beginnen und Tausende Organisationen erreichen."
+  ],
+  "Datenschutz": [
+   "privacy",
+   "Was über Sie gesammelt wird, wer es behalten darf und wie Sie verringern, was Ihre Hände verlässt."
+  ],
+  "Schwachstellen": [
+   "vulnerabilities",
+   "Lücken und Softwarefehler: Schwere, Betroffene und ob die Korrektur wirklich ankam."
+  ],
+  "Geräte": [
+   "devices",
+   "Telefone, Computer und Zubehör: Vorstellungen, Updates und Tests."
+  ],
+  "Artikel": [
+   "articles",
+   "Längere Analysen: die Geschichte hinter der Nachricht."
+  ],
+  "Forschung": [
+   "research",
+   "Ausführliche Forschung und Berichte zu Cybersicherheit und Information."
+  ]
+ },
+ "t": {
+  "menu": "Menü",
+  "search_ph": "Diese Seite durchsuchen…",
+  "no_results": "Keine Treffer",
+  "try_again": "Versuchen Sie ein anderes Wort",
+  "search_failed": "Suche nicht verfügbar",
+  "lead": "Topmeldungen",
+  "latest": "Zuletzt erschienen",
+  "all": "Alle",
+  "rss": "RSS",
+  "home": "Startseite",
+  "related": "Verwandte Artikel",
+  "share": "Teilen:",
+  "copy": "Link kopieren",
+  "copied": "Kopiert",
+  "read": "Min. Lesezeit",
+  "items": "Beiträge",
+  "empty": "Noch nichts vorhanden. Dieser Bereich füllt sich mit dem ersten Beitrag.",
+  "about": "Über uns",
+  "policy": "Redaktionsstatut & Korrekturen",
+  "contact": "Kontakt",
+  "rights": "Alle Rechte vorbehalten",
+  "terms": "Nutzungsbedingungen und Datenschutz auf",
+  "main_site": "der Hauptseite",
+  "ifj": "Mitglied der Internationalen Journalisten-Föderation (IFJ)",
+  "nf_title": "Seite nicht gefunden",
+  "nf_text": "Die gesuchte Seite existiert nicht oder ihre Adresse hat sich geändert.",
+  "nf_btn": "Zur Startseite",
+  "stub_chip": "Wird migriert",
+  "stub_text": "Dieser Artikel ist auf der aktuellen Seite online und wird hier mit dem übrigen Archiv neu aufgebaut, sobald der vollständige Export vorliegt. Adresse und Erscheinungsdatum bleiben gleich, für den Leser ändert sich nichts.",
+  "stub_link": "Jetzt auf der aktuellen Seite lesen",
+  "logo_alt": "Logo Jafar Bdran",
+  "mode": "Zwischen Tag und Nacht wechseln",
+  "search": "Suchen"
+ },
+ "months": [
+  "Januar",
+  "Februar",
+  "März",
+  "April",
+  "Mai",
+  "Juni",
+  "Juli",
+  "August",
+  "September",
+  "Oktober",
+  "November",
+  "Dezember"
+ ]
+}
