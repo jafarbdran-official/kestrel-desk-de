@@ -27,5 +27,3 @@ Die Entscheidung, die ein Verantwortlicher eines arabischen Onlineshops treffen 
 Für den Kunden gibt es eine einfache Entscheidung: Wer in einem verdächtigen Zeitraum in einem Shop gezahlt hat, beobachtet den Kontoauszug mindestens zwei Wochen und fordert eine neue Karte, wenn eine unbekannte Belastung erscheint, denn eine gestohlene Karte wird meist Wochen später genutzt, nicht am selben Tag.
 
 Was wir nicht wissen: ob die Karten tatsächlich genutzt wurden, wie viele Menschen genau bestohlen wurden, ob das Unternehmen Einzelheiten zum Anbieter nennt, über den der Code kam, und ob die Anbieter, bei denen die Skripte gehostet wurden, ihre Praxis ändern. Was wir wissen: Sechs Wochen vergingen bis zur Entdeckung, und die Entdeckung kam von externen Forschern, nicht vom Shop.
-
-Beschreibung des Titelbilds (Stil 2, ohne Quellentext, nur das Logo): der Bildschirm eines Telefons mit einer beleuchteten Kassenseite in einem Auto bei Nacht und ein Lichtreflex auf der Scheibe, ohne Gesichter und ohne Logos. Kategorie: Datenlecks. Etiketten: Supré, Kartendiebstahl, E-Commerce, WebRTC, Code Dritter, Australien.

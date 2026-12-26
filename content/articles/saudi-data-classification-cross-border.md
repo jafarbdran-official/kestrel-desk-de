@@ -27,5 +27,3 @@ Die Entscheidung, die ein Verantwortlicher eines saudischen oder in Saudi-Arabie
 Ein Punkt zur künstlichen Intelligenz bleibt und erklärt den Zeitpunkt: Modelle und Werkzeuge brauchen Daten zum Trainieren und Arbeiten, und die Klassifizierung entscheidet, welche Daten welches Werkzeug erreichen dürfen. Wer nicht klassifiziert, weiß nicht, welche Daten er welchem Modell gegeben hat, und das ist eine Frage, die ihm gestellt wird.
 
 Was wir nicht wissen: ob der endgültige Wortlaut so angenommen wird, welche Kriterien der Folgenabschätzung das Nationale Datenmanagementbüro veröffentlicht, ob die Souveränitätspolitik Lokalisierungspflichten ergänzt und wie Stellen gemischte Daten behandeln. Die Konsultation endet am 26. Dezember, und der endgültige Wortlaut ist nicht veröffentlicht.
-
-Beschreibung des Titelbilds (Stil 2, ohne Quellentext, nur das Logo): Metallregale eines Archivs in einem dunklen Lager mit kleinen Lampen an jedem Regal, ohne Menschen und ohne Logos. Kategorie: Datenschutz. Etiketten: Saudi-Arabien, SDAIA, Datenklassifizierung, Datensouveränität, Datenschutz, künstliche Intelligenz.

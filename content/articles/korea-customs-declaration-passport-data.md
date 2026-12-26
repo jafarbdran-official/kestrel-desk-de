@@ -29,5 +29,3 @@ Die Entscheidung, die ein Verantwortlicher eines Bürgerportals in einem arabisc
 Für Reisende bleibt: in den kommenden Wochen Nachrichten beobachten, die vom Zoll zu kommen behaupten, keine Passdaten in einen Link aus einer Nachricht eingeben und einem Anruf misstrauen, der eine „offene Anmeldung" bestätigt haben will oder eine Geldbuße verlangt.
 
 Was wir noch nicht wissen: wer den Angriff ausführte, warum die Behörde ihn als KI-gestützt beschrieb, das genaue Zeitfenster der exponierten Sätze und ob vollständige Passnummern abflossen oder maskiert blieben, wie die Behörde sagte. Die Behörde erklärte, die Untersuchung dauere an.
-
-Beschreibung des Titelbilds (Stil 2, ohne Quellentext, nur das Logo): eine Ankunftshalle eines internationalen Flughafens bei Nacht, Reisende, die Formulare auf dem Telefon ausfüllen, eine beleuchtete Anzeigetafel ohne lesbaren Text, ohne Logos. Kategorie: Datenlecks. Etiketten: Südkorea, Zoll, Reisendendaten, Pässe, Datenaufbewahrung, Phishing.

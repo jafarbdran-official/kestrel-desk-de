@@ -27,5 +27,3 @@ Die Entscheidung, die ein Verantwortlicher eines arabischen Telekomunternehmens 
 Für den Nutzer gibt es eine einfache Entscheidung ohne Anwalt: Eine ohne Identität gekaufte SIM ist eine SIM, die in deinem Namen oder gegen dich genutzt werden kann, und der Ausweis beim Kauf ist keine Demütigung, sondern das Glied, das erkennen lässt, wer die Nachricht geschickt hat, die dich erpresst.
 
 Was wir nicht wissen: die Einzelheiten der Verstöße je Betreiber, ob die Bußen vor Gericht angefochten werden, ob die Messindikatoren veröffentlicht wurden und ob sich die Aufsichtsmethode zwischen 2024 und 2026 geändert hat. Die Mitteilung nannte Summen und allgemeine Gründe und veröffentlichte keine Messtabellen.
-
-Beschreibung des Titelbilds (Stil 2, ohne Quellentext, nur das Logo): ein Regal mit verpackten SIM-Karten und davor ein offenes Namensbuch mit einem Stift, ohne Gesichter und ohne Logos. Kategorie: Nachrichten. Etiketten: Algerien, Telekommunikation, Teilnehmeridentifikation, Geldbußen, Dienstqualität, Mobilis.
