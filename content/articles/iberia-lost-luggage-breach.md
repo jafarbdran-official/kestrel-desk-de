@@ -1,0 +1,31 @@
+---
+title: "Iberia: Der Einstieg war das System für verlorenes Gepäck, und die Geldbuße kam vor dem Vorfall"
+date: "2026-12-27"
+category: "Datenlecks"
+slug: "iberia-lost-luggage-breach"
+summary: "Die spanische Fluggesellschaft Iberia hat einigen Kunden mitgeteilt, dass jemand unbefugten Zugang zu dem System erlangte, mit dem sie verlorenes Gepäck verwaltet, und dass ein Teil ihrer personenbezogenen Daten offengelegt wurde, wie Euronews am 25. Dezember und Helm am 26. Dezember unter Berufung auf die Bestätigung der Gesellschaft berichteten."
+cover: "/assets/covers/iberia-lost-luggage-breach.webp"
+tags: ["Iberia", "Spanien", "Fluggesellschaften", "verlorenes Gepäck", "Phishing", "Datenschutz"]
+---
+
+Die spanische Fluggesellschaft Iberia hat einigen Kunden mitgeteilt, dass jemand unbefugten Zugang zu dem System erlangte, mit dem sie verlorenes Gepäck verwaltet, und dass ein Teil ihrer personenbezogenen Daten offengelegt wurde, wie Euronews am 25. Dezember und Helm am 26. Dezember unter Berufung auf die Bestätigung der Gesellschaft berichteten.
+
+Die Gesellschaft erklärte, der Vorfall sei „nicht großflächig" und betreffe sehr wenige Personen, nannte aber keine Zahl. Die E-Mails an potenziell Betroffene begannen am Heiligabend einzutreffen. Die möglicherweise offengelegten Daten sind laut Euronews Vor- und Nachname, E-Mail-Adresse, Telefonnummer, Passagierkennung und Ticketnummer sowie Abflug- und Zielort, Gepäckanhänger und der Ort, an den die Koffer geliefert werden sollten.
+
+Die Gesellschaft schloss nach bisherigem Kenntnisstand aus, dass die Angreifer an Zugangsdaten, Passwörter oder Kartendaten gelangten. Sie erklärte, ihre Sicherheitsprotokolle zur Eindämmung aktiviert, die Zugriffskontrollen für das Gepäcksystem verschärft, die Überwachung auf verdächtige Aktivität verstärkt und die Datenschutzbehörde informiert zu haben.
+
+Euronews wies darauf hin, dass die Gesellschaft im November 2025 einen weiteren Vorfall nach einem Angriff auf einen ihrer Zulieferer erlebte, dass die damals betroffenen Daten Namen, E-Mails und Nummern von Kundenkarten umfassten, und dass die spanische Datenschutzbehörde im März 2026 eine Geldbuße von 650.000 Euro wegen „unzureichender Sicherheitsmaßnahmen" in einem Fall vor diesem Angriff verhängte.
+
+Diese Geldbuße ist die wichtigste Zeile des Vorfalls, weil sie die Bedeutung des in den Erklärungen wiederholten Satzes ändert: „sehr wenige Personen". Wenn die Aufsicht Monate zuvor festgestellt hat, dass die Maßnahmen unzureichend sind, wird ein erneuter Vorfall in einem Teilsystem zum Beleg dafür, dass das Problem nie ein System war, sondern die Art der Risikobewertung: periphere Systeme wie Gepäckverwaltung und Lieferung gelten als weniger sensibel, obwohl sie dasselbe Material tragen wie die Kernsysteme.
+
+Die technische Voraussetzung ist hier kein Fehler der Buchungsseite, sondern eines Systems am Rand des Betriebs: eine Abfertigungsfirma, ein Lieferpartner oder ein Formular, in das Lieferdaten eingegeben werden. Solche Systeme erhalten Zugang zu vollständigen Flugdaten, weil sie ihn zum Arbeiten brauchen, und bekommen meist nicht dieselbe Prüfung und dieselben Penetrationstests, weil sie nie auf dem Bildschirm erscheinen, den der Reisende sieht.
+
+Wer ist tatsächlich exponiert? Der Reisende, dessen Koffer verloren ging oder verspätet war und der eine Adresse für die Lieferung hinterließ. Das ist eine sich selbst auswählende Gruppe: klein, aber mit reicheren Daten als ein gewöhnlicher Passagier, denn die Adresse für die Lieferung eines Koffers ist eine Adresse, die Menschen tatsächlich nutzen. Wer hält sich für exponiert und ist es nicht? Jeder Iberia-Passagier, der die Nachricht las, während die Gesellschaft den Vorfall als begrenzt bezeichnet und Passwörter wie Karten ausschließt.
+
+Was abfloss, ist genau das Material einer erfolgreichen Phishing-Nachricht: Name, E-Mail, Telefon, Ticketnummer, Route, Gepäckanhängernummer und Lieferadresse. Eine Nachricht, Ihr Koffer sei auf Flug soundso verspätet, bestätigen Sie hier die Lieferadresse, braucht keine neue Breach, weil jedes Element darin wahr ist.
+
+Die Entscheidung, die ein Verantwortlicher einer arabischen Fluggesellschaft oder eines Transportunternehmens treffen sollte, lässt sich in vier Punkten fassen. Erstens periphere Systeme als sensible Systeme erfassen, denn wer vollständige Flugdaten hat, hat genug für Phishing, auch wenn es ein Gepäck- oder Liefersystem ist. Zweitens die Lieferadresse nach Abschluss der Lieferung nicht mehr aufbewahren, denn eine Adresse ist stundenlang ein operativer Wert und danach eine dauerhafte Sicherheitslast. Drittens Teilsystemen keinen Zugriff über das Minimum hinaus geben: ein Lieferunternehmen braucht Name und Adresse des Koffereigentümers, nicht Ticketnummer und Route. Viertens eine konkrete Mitteilung, die dem Kunden sagt, was genau abfloss und was zu tun ist, denn „sehr wenige Personen" ohne Zahl und Detail lässt den Kunden nicht einschätzen, wovor er sich hüten soll. Hinzu kommt eine Vertragsklausel mit jedem Abfertigungs- oder Lieferpartner, die festlegt, worauf er zugreifen darf, wie lange er es behält, wie schnell er einen Vorfall melden muss und welches Recht die Airline zur Prüfung seiner Systeme hat, denn Daten, die die Airline nicht hat, kann sie nicht schützen, und sie erfährt nicht einmal, dass sie abflossen, wenn es ihr nicht der sagt, der sie hat. In einem Markt, in dem arabische Airlines mit globalen Abfertigern an mehreren Flughäfen arbeiten, ist diese Klausel der Unterschied zwischen einem gemanagten Vorfall und einem, den die Zeitung entdeckt.
+
+Für den Reisenden gilt die praktische Regel: Jede Nachricht, die eine Ticketnummer, einen Gepäckanhänger oder eine Lieferadresse nennt und nicht von der offiziellen Domain der Gesellschaft kommt, gilt als Phishing, bis das Gegenteil bewiesen ist, und die Prüfung erfolgt durch einen Anruf bei der Gesellschaft unter der auf ihrer Website veröffentlichten Nummer, nicht unter der Nummer aus der Nachricht.
+
+Was wir noch nicht wissen: wie viele betroffen sind, wann der unbefugte Zugang begann und wie lange er dauerte, und ob der Eindringling von außen kam oder in der Abfertigungskette saß. Die Gesellschaft erklärt, die Behörde informiert zu haben und die Untersuchung laufe weiter.
