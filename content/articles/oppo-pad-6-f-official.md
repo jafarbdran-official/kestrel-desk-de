@@ -47,3 +47,5 @@ Der Markt für günstige Tablets in der arabischen Region ruht auf zwei Nutzunge
 ### Meine Einschätzung
 
 Dieses Tablet versteht seine Aufgabe gut: großer Bildschirm, riesiger Akku und niedriger Preis, mit klaren Kompromissen bei der Leistung. Das ist die richtige Form für ein günstiges Tablet, denn wer es kauft, will keine schweren Spiele laufen lassen, sondern schauen, lesen und telefonieren.
+
+Die Zahl, bei der man innehalten sollte, ist 1.400 Ladezyklen: OPPO nennt die Lebensdauer des Akkus offen, was in dieser Klasse selten ist. Würden Hersteller diese Zahl bei allen Geräten angeben, wäre die Wahl viel leichter, denn die Akkulebensdauer bestimmt tatsächlich die Lebensdauer eines Tablets.

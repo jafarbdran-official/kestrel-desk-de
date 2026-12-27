@@ -39,3 +39,5 @@ Separat meldete IT之家 am 7. Dezember, dieselbe Version habe einen Zugang zu i
 ### Meine Einschätzung
 
 Das Wichtigste an diesem Update ist nicht die KI-Leiste und nicht die Hintergründe, sondern der iCloud-Zugang. Ein Unternehmen, das ein vollständig geschlossenes System baut, öffnet eine Tür zum Dienst eines Wettbewerbers — es erkennt also, dass seine Nutzer auch Apple-Geräte besitzen und ihre Dateien brauchen. Das ist ein praktisches Eingeständnis, dass vollständige Abschottung nicht mehr möglich ist.
+
+Andererseits macht die Menge kleiner Funktionen in einem Update es dem Nutzer schwer zu erkennen, was sich wirklich geändert hat. Ich wünschte, Huawei veröffentlichte kurze Hinweise mit fünf Punkten statt einer langen Liste, denn eine Funktion, die der Nutzer nicht kennt, existiert nicht. Ergänzend: Unbegrenzte Verfügbarkeit heißt nicht, dass jedes Gerät das Update am selben Tag erhält, sondern nur, dass das Unternehmen die Nutzerzahl nicht mehr begrenzt; die Verteilung bleibt nach Modell und Region gestaffelt.

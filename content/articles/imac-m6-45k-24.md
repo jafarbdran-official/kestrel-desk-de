@@ -17,3 +17,5 @@ Laut der Mitteilung hat der M6 eine CPU mit bis zu 12 Kernen (zwei mehr als zuvo
 ### Für wen ist das Gerät?
 
 Apple zielt auf Familien, Studierende, angehende Kreative und kleine Unternehmen. Das Gerät läuft mit macOS 27.
+
+Meine Einschätzung: Wer einen iMac mit M1 oder Intel besitzt, wird den Unterschied spüren; für Besitzer eines M4 ist der Sprung deutlich kleiner, als die Schlagzeilen nahelegen. Apples Vergleiche sollte man genau lesen, denn jede Zahl wird gegen ein bestimmtes Gerät gemessen. Preis und Verfügbarkeitsdatum stehen nicht in dem hier erfassten Teil der Mitteilung, daher lohnt ein Blick auf Apples offizielle Seite.

@@ -41,3 +41,5 @@ Es gibt keinen Preis für beide Versionen, keine Liste konkreter Märkte und kei
 ### Meine Einschätzung
 
 Das Wichtigste an diesen Leaks ist nicht das Datum, sondern das Design: Das Muster namens schwebende Katze auf der Rückseite ähnelt dem, was chinesische Hersteller in der Mittelklasse üblicherweise tun, um Menschen anzuziehen, die ein anders aussehendes Telefon wollen. Das kann im arabischen Markt eine Trumpfkarte sein, wo die Optik vor den Zahlen verkauft.
+
+Aber die Klasse, in der Reno arbeitet, ist sehr voll geworden, und der Snapdragon 7 Gen 4 allein reicht nicht mehr zum Wettbewerb, nachdem andere Hersteller stärkere Chips zum gleichen Preis verbreitet haben. Der Erfolg des Geräts wird am Preis gemessen, mehr als an jeder Spezifikation, und OPPO hat den Preis noch nicht genannt.

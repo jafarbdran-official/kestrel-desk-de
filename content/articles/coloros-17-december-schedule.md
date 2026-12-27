@@ -47,3 +47,5 @@ Dagegen werden OnePlus 12R, Nord 5 und Nord CE5 Mitte Dezember aktualisiert, Mon
 ### Meine Einschätzung
 
 Der Wert dieses Zeitplans liegt nicht in den Daten, sondern in der Botschaft: Drei Marken unter einem Unternehmen teilen nun ein System und einen Zeitplan, was dem Unternehmen erhebliche Entwicklungskosten spart, die drei Telefone aber im Erlebnis ähnlich macht. Wer ein Realme oder OnePlus kauft, weiß heute, dass er eine Oberfläche bekommt, die der von OPPO sehr nahe ist.
+
+Ich wünschte, das Unternehmen würde Termine je Region veröffentlichen statt eines globalen Zeitplans. Wer ein Telefon in Damaskus oder Beirut hat, kann aus diesem Plan nicht erkennen, ob seine Region gemeint ist, und diese Unklarheit wiederholt sich jeden Monat.

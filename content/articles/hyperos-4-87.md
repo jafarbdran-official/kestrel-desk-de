@@ -21,3 +21,5 @@ Ein weiches Glas-Material und Lichteffekte, die auf Berührung und Ziehen reagie
 ### Verfügbarkeit
 
 Der Seite zufolge beginnt der Rollout Anfang November 2026; der Zeitplan sei eine Schätzung und variiere je nach Region, Netzbetreiber und Modell.
+
+Meine Einschätzung: Die Zahlen stammen aus internen Tests des Herstellers, und ein Unterschied von Sekundenbruchteilen zwischen zwei Systemversionen braucht eine unabhängige Messung.

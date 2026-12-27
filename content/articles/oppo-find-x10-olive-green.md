@@ -45,3 +45,5 @@ Es ist nicht sicher, dass die Olivgrün-Version die Märkte des Nahen Ostens err
 ### Meine Einschätzung
 
 Eine neue Farbe ist ein billiger Ersatz für ein neues Gerät geworden. Das ist an sich kein Fehler, zeigt aber, dass der Innovationszyklus in der Oberklasse langsamer geworden ist als der Marketingzyklus. Hersteller brauchen alle zwei Monate Neuigkeiten, die Hardware ändert sich nicht alle zwei Monate, also füllen sie die Lücke mit Farben.
+
+Beachtung verdient eher der Preis als die Farbe. Kommt die Olivgrün-Version nur in der höchsten Ausstattung, ist sie eine Kostensteigerung und keine zusätzliche Option, und das sollte der Käufer vor seiner Entscheidung wissen.

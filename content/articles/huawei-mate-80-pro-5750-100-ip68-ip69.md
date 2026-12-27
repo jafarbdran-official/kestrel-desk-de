@@ -21,3 +21,5 @@ Eine 50-MP-Hauptkamera mit variabler Blende von f/1,4 bis f/4,0 und optischer St
 ### Speicher und Akku
 
 16 GB Arbeitsspeicher und 512 GB Speicher, ohne Unterstützung für Speicherkarten. Der Akku hat 5750 mAh, kabelgebunden sind bis zu 100 W und kabellos bis zu 80 W möglich. Das System ist EMUI 15.0. Die offizielle Datenblattseite nennt weder Preis noch Marktstart, daher lohnt ein Blick in den offiziellen Store des jeweiligen Landes.
+
+Meine Einschätzung: Das kabellose Laden mit 80 W und die variable Blende sind die auffälligsten Punkte der Seite; die tatsächliche Leistung braucht unabhängige Tests.

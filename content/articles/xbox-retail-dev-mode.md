@@ -45,3 +45,5 @@ Das größte Hindernis bleibt aber außerhalb dieser Änderungen: der Marktzugan
 ### Meine Einschätzung
 
 Das Wichtigste hier ist nicht FSR, sondern das Ende der Vorabgenehmigung von Ideen. Dass ein kleines Studio zwei Wochen wartet, um zu erfahren, ob sein Konzept akzeptiert wird, ist genau die Art Hindernis, die Entwickler zum PC treibt. Dieser Schritt weg sagt: Microsoft will von Spielen hören, nachdem sie entstanden sind, nicht bevor sie begonnen wurden.
+
+Aber eine teilweise Freischaltung bleibt teilweise: Eine Ladenkonsole mit fehlenden Funktionen ist kein Dev-Kit und kann Probleme schaffen, die schwer zu diagnostizieren sind, weil der Unterschied zwischen beiden Geräten nicht erklärt wird. Ich hoffe, Microsoft veröffentlicht eine klare Tabelle des Fehlenden, damit Entwickler wissen, wann echte Hardware nötig ist.
