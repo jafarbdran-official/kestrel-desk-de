@@ -1,12 +1,21 @@
 ---
 title: "Ägypten: 7,76 Millionen Datensätze für sechs staatliche Universitäten — und die richtige parlamentarische Frage lautet nicht, ob das Leck echt ist"
 date: "2026-12-25"
+updated: "2026-12-27"
 category: "Datenlecks"
 slug: "egypt-six-universities-7-76-million-records-claim"
 summary: "Marwa Burayṣ, Abgeordnete im ägyptischen Parlament, richtete eine Anfrage an den Kommunikations- und den Hochschulminister zur Frage, wie gut personenbezogene Daten in staatlichen Stellen geschützt sind, nachdem Datensätze im Umfang von rund 7,76 Millionen Einträgen sechs staatlichen Universitäten zugeschrieben wurden. Sie sagte ausdrücklich, die Richtigkeit der Angaben und die Größe des Lecks seien nicht überprüft."
 cover: "/assets/covers/egypt-six-universities-7-76-million-records-claim.webp"
 tags: ["Ägypten", "Universitäten", "Personendaten", "Parlament", "Datenbanken"]
 ---
+
+Aktualisierung, 27. Dezember 2026: Wir haben zwei Absätze ergänzt, zur mehr als fünf Jahre verspäteten Durchführungsverordnung des Datenschutzgesetzes 151 von 2020 und dazu, dass die veröffentlichte Zahl von niemandem gezählt wurde. Adresse und ursprüngliches Erscheinungsdatum bleiben unverändert.
+
+Dieser Satz, „nicht unabhängig geprüft", ist das Wichtigste an der Meldung, denn er bedeutet, dass die große Zahl, die durch die Seiten lief, nicht das Ergebnis einer Untersuchung ist, sondern umlaufendes Material. Wer 7,76 Millionen liest, nimmt an, jemand habe sie gezählt, dabei hat sie noch niemand gezählt. Der Unterschied zwischen einer behaupteten und einer geprüften Zahl ist kein journalistisches Detail, sondern der Unterschied zwischen einem gemanagten Vorfall und einem, der von Gerüchten gemanagt wird.
+
+Der von der Abgeordneten gelieferte Kontext macht die Sache breiter als Universitäten: Das Datenschutzgesetz 151 von 2020 wurde erlassen, doch seine Durchführungsbestimmungen verzögerten sich mehr als fünf Jahre, obwohl das Gesetz eine Frist von sechs Monaten setzte, bevor sie per Dekret 816 von 2025 kamen. Die Institutionen lebten also jahrelang in einer Lage, in der die Regel verkündet und die Details fehlten, eine Lage, in der der Beamte nicht genau weiß, was zu tun ist, und der Bürger nicht, was ihm zusteht.
+
+<p>Zum Vergleich haben wir früher über <a href="/2026/12/saudi-data-classification-cross-border.html">die Datenklassifizierung in Saudi-Arabien</a>, <a href="/2026/12/difc-data-protection-rules-ai.html">die Datenschutzregeln im DIFC</a> und <a href="/2026/12/algeria-telecom-fines-subscriber-files.html">die Teilnehmerdaten in Algerien</a>.</p>
 
 Marwa Burayṣ, Abgeordnete im ägyptischen Repräsentantenhaus, hat eine Anfrage an den Minister für Kommunikation und Informationstechnik sowie an den Minister für Hochschulbildung und wissenschaftliche Forschung gerichtet: zur Wirksamkeit des Schutzes personenbezogener Daten in staatlichen Stellen und dazu, ob öffentliche Ausgaben für Digitalisierungsprojekte die Datenbanken tatsächlich absichern. Das berichten Al-Masry Al-Youm und Al-Nahar am 24. Dezember. Auslöser ist das Kursieren elektronischer Datensätze, die sechs staatlichen Universitäten zugeschrieben werden — Kairo, Benha, Kafr El-Scheich, South Valley, Sadat City und Al-Asher — mit einer angegebenen Gesamtzahl von annähernd 7,76 Millionen Einträgen in 87 elektronischen Tabellen, die nach dem, was kursiert, persönliche, akademische und administrative Daten enthalten, darunter Personalausweisnummern, Passdaten, Telefonnummern und Zugangsdaten für einige Systeme.
 
