@@ -7,6 +7,7 @@ summary: "CSG Forte, ein US-Anbieter für Abrechnung und Zahlungsabwicklung, ist
 cover: "/assets/covers/ein-zahlungsabwickler-ist-seit-einer.webp"
 tags: ["Technik", "Unternehmenssicherheit"]
 ---
+CSG Forte, ein US-Anbieter für Abrechnung und Zahlungsabwicklung, ist nach einem Cyberangriff seit etwa einer Woche teilweise außer Betrieb. Betroffen sind Kartenzahlungen, elektronische Banküberweisungen und Online-Rechnungszahlungen von Hausverwaltungen, Versorgern, Telekommunikationsfirmen und Kommunen, und Mieten, Grundsteuern sowie Wasser- und Stromrechnungen sind in der Weihnachtswoche überfällig geworden.
 
 In einem Update am Mittwoch um 20.45 Uhr Ostküstenzeit erklärte das Unternehmen, es werde "Kunden im Laufe dieser Woche und über das Feiertagswochenende weiter wieder online bringen". Ein Datum für die vollständige Wiederherstellung nannte es nicht. Die Störungen auf seiner Plattform waren eine Woche zuvor bekannt geworden.
 
