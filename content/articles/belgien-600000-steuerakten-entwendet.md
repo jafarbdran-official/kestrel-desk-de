@@ -2,11 +2,11 @@
 title: "Belgien: 600.000 Steuerakten entwendet, und der Schlüssel war die nationale Registernummer selbst"
 date: "2026-12-22"
 updated: "2026-12-28"
-category: "Technik"
+category: "Datenlecks"
 slug: "belgien-600000-steuerakten-entwendet"
 summary: "Der Föderale Öffentliche Dienst Finanzen Belgiens (SPF Finance) meldete am Freitag, 18. Dezember, dass personenbezogene Daten von rund 600.000 Menschen bei einem Cyberangriff in den Tagen vor der Ankündigung gestohlen wurden, laut der Erklärung, über die Euronews und Sudinfo berichteten."
 cover: "/assets/covers/belgien-600000-steuerakten-entwendet.webp"
-tags: ["Technik"]
+tags: ["Datenlecks"]
 ---
 
 Aktualisierung, 28. Dezember 2026: Der Dienst aktualisierte seine Erklärung am 23. Dezember. Die wichtigste Klarstellung darin ist, dass die Angreifer in vielen Akten die Nationalregisternummer selbst besaßen, sodass der Angriff keine neuen Identitäten enthüllte, sondern eine bekannte Nummer in einen Namen und eine Adresse verwandelte: Die Nummer wurde zum Schlüssel zu einer Person.Der Föderale Öffentliche Dienst Finanzen Belgiens (SPF Finance) meldete am Freitag, 18. Dezember, dass personenbezogene Daten von rund 600.000 Menschen bei einem Cyberangriff in den Tagen vor der Ankündigung gestohlen wurden, laut der Erklärung, über die Euronews und Sudinfo berichteten. Der Dienst teilte mit, sein System enthalte Daten von etwa sieben Millionen Menschen, und entwendet worden seien nationale Registernummern, Namen und Postleitzahlen sowie in einigen Fällen Adressen.
