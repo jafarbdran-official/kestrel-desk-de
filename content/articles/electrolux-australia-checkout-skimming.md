@@ -1,6 +1,6 @@
 ---
 title: "Electrolux: Ein bösartiges Skript lief dreieinhalb Monate, und das Unternehmen fand es am Weihnachtstag"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenlecks"
 slug: "electrolux-australia-checkout-skimming"
 summary: "Der schwedische Hausgerätehersteller Electrolux erklärte am Sonntag, 27. Dezember, rund 18.000 Kunden könnten von einem Cyberangriff betroffen sein, der ihre Daten einschließlich Kartendaten aus fünf australischen Onlineshops gestohlen habe, so Reuters und die australische Nachrichtenagentur AAP."

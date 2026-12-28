@@ -1,6 +1,6 @@
 ---
 title: "Japan: Daten von 300.000 Menschen aus Mynaportal geleakt, und meist sind es nie eingereichte Anträge"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenlecks"
 slug: "mynaportal-japan-300000-draft-leak"
 summary: "Die japanische Digitalagentur gab am 25. Dezember bekannt, dass Daten von rund 300.000 Menschen aus dem Regierungsportal Mynaportal geleakt sein könnten, nach unautorisiertem Zugriff auf das Online-Antragssystem und den One-Stop-Dienst zur Firmengründung. In ihrer offiziellen Erklärung teilte die Agentur mit, die Zahlen könnten sich mit fortschreitender Untersuchung ändern, die betroffenen Dienste seien am 19."

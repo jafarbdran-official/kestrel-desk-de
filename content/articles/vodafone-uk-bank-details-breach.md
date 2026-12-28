@@ -1,6 +1,6 @@
 ---
 title: "Vodafone: Abgeflossen ist keine Karte, sondern Kontonummer und Sort Code, und das ist der Schlüssel zu einer anderen Art von Betrug"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenlecks"
 slug: "vodafone-uk-bank-details-breach"
 summary: "Vodafone in Großbritannien erklärte am Sonntag, 27. Dezember, ein unbefugter Dritter habe Zugang zu „begrenzten Informationen\" einiger Kunden gehabt, in einem Angriff, den das Unternehmen am 22. Dezember erkannte, es habe die betroffenen Systeme sofort außer Betrieb genommen, und weniger als 25.000 Kunden seien betroffen, so der Guardian, die Associated Press und BleepingComputer."

@@ -1,6 +1,6 @@
 ---
 title: "Jordanien: Eine Erpressergruppe behauptet 38 GB von ATICO-Fakhreldin, das Unternehmen schweigt"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Ransomware"
 slug: "atico-fakhreldin-interlock-jordan"
 summary: "Die Gruppe Interlock erklärte am 23. Dezember, sie sei in die jordanische ATICO-Fakhreldin Group eingedrungen und habe mehr als 38 Gigabyte Daten entwendet, und veröffentlichte die Behauptung auf ihrer eigenen Leak-Seite. Zwei jordanische Medien, Khaberni und Klyoum, griffen den Fall am 26."

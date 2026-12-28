@@ -1,6 +1,6 @@
 ---
 title: "Katar: eine amtliche Leitlinie zu Datenschutztechnologien, und wer entscheidet, was als «angemessene» Absicherung gilt"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenschutz"
 slug: "qatar-ncsa-privacy-advisory"
 summary: "Die Nationale Agentur für Cybersicherheit Katars hat eine Leitlinie zu Datenschutztechnologien veröffentlicht, erarbeitet von ihrer Abteilung für den Schutz der Privatsphäre personenbezogener Daten. Das Dokument trägt die Referenz PDPPL-202605AN (A), Version 0.1, datiert September 2026, umfasst 31 Seiten, ist als öffentlich eingestuft und richtet sich an die Stellen, die dem Gesetz Nr."

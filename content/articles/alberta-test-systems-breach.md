@@ -1,6 +1,6 @@
 ---
 title: "Alberta: 350.000 Menschen in Testsystemen, und Nummern, die sich nicht ändern lassen"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenlecks"
 slug: "alberta-test-systems-breach"
 summary: "Die Regierung der kanadischen Provinz Alberta teilt mit, am 12. Dezember sei ein Sicherheitsvorfall gemeldet worden, eine Untersuchung habe bestätigt, dass jemand ohne Erlaubnis in Regierungssysteme gelangte, Informationen stahl und einige davon online veröffentlichte, und was offengelegt sein könnte, umfasse Namen, Geburtsdaten, Adressen, Alberta-Krankenversicherungsnummern und Sozialversicherungsnummern, bei bis…"

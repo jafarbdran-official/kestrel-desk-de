@@ -1,6 +1,6 @@
 ---
 title: "Südkorea: 80.000 Nutzer auf zwei staatlichen Jobportalen, und die Lücke war eine Umgehung der Authentifizierung"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Datenlecks"
 slug: "korea-hrd-authentication-bypass"
 summary: "Der Human Resources Development Service of Korea, eine Agentur des Arbeitsministeriums, meldete am 20. Dezember, die Daten von 80.839 Nutzern seiner Websites National Competency Standards und Job Competency Bank seien nach einem externen Angriff auf beide Seiten geleakt."
