@@ -1,0 +1,31 @@
+---
+title: "Ihr Paket liegt fest, zahlen Sie eine kleine Gebühr: Warum winzige Beträge besser funktionieren als große Summen"
+date: "2026-12-20"
+category: "Technik"
+slug: "ihr-paket-liegt-fest-zahlen-sie-eine"
+summary: "Am 14. Dezember warnte das kuwaitische Kommunikationsministerium vor E-Mails, die den Namen Kuwait Post missbrauchen und Links enthalten, die zur Zahlung von Postgebühren oder zur Eingabe persönlicher und Bankdaten auffordern, wie die Zeitung Al-Anbaa aus der Mitteilung des Ministeriums berichtete und die Seite Kuwait One am Folgetag zusammenfasste."
+cover: "/assets/covers/ihr-paket-liegt-fest-zahlen-sie-eine.webp"
+tags: ["Technik"]
+---
+
+Am 14. Dezember warnte das kuwaitische Kommunikationsministerium vor E-Mails, die den Namen Kuwait Post missbrauchen und Links enthalten, die zur Zahlung von Postgebühren oder zur Eingabe persönlicher und Bankdaten auffordern, wie die Zeitung Al-Anbaa aus der Mitteilung des Ministeriums berichtete und die Seite Kuwait One am Folgetag zusammenfasste. Das Ministerium erklärte, E-Mail sei bei Kuwait Post kein anerkannter Weg, um mit Kunden über die Zahlung von Gebühren zu kommunizieren, diese Kommunikation erfolge über die zugelassenen Postämter in den Wohngebieten, und rief dazu auf, nicht auf die Nachrichten zu reagieren, ihre Links nicht zu öffnen und keine Daten zu teilen.
+
+Die Formel, die die Zusammenfassung beschrieb, ist die, die jeder Onlinekäufer in der Region sieht: eine Nachricht, das Paket sei zurückgehalten, man müsse eine kleine Gebühr für die erneute Zustellung zahlen, mit einem Link auf eine Seite, die wie eine offizielle Website aussieht und Kartennummer und dann den Bestätigungscode verlangt, der aufs Handy kommt. Der kleine Betrag ist der Köder, gesucht wird der Code.
+
+Der Gedanke, der Aufmerksamkeit verdient: Der Erfolg dieser Art beruht nicht auf Gier, sondern auf Rechnung. Der Betrüger verlangt vom Opfer keine große Überweisung, sondern eine kleine Zahl in einem alltäglichen Zusammenhang: Wer ein Paket erwartet, weiß, dass Zoll- oder Zustellgebühren existieren, und dass man sie über einen Link zahlt, ist in einer Welt, in der alles digital geworden ist, nicht befremdlich. Der natürliche Einwand «ich verliere ja nicht viel» ist genau das, was die Tür öffnet.
+
+Die technische Bedingung, die die Kette schließt, ist der Bestätigungscode. Wer die Kartennummer hat, kann sie in den meisten modernen Systemen nicht allein nutzen, weil er den Code braucht, der an das Handy des Opfers geht. Deshalb begnügt sich die gefälschte Seite nicht mit der Karte, sie zeigt ein Feld für den Code und kann ihn erneut senden oder das Opfer bitten, ihn «zur Bestätigung» einzugeben. Der Moment, in dem der Code auf einer Seite eingegeben wird, die nicht der Bank gehört, ist der Moment, in dem ein Diebstahlsversuch zum Diebstahl wird.
+
+Betroffen ist hier eine breitere Gruppe als die, die mit der offiziellen Post zu tun hat. In den letzten Jahren bestellen viele Menschen am Golf Waren bei ausländischen Onlineshops, das Paket kommt über ein Versandunternehmen oder die Post, und «die kleine Gebühr» wird Teil der Erfahrung. Der Betrüger zielt nicht auf den Nutzer der staatlichen Post, sondern auf den, der auf etwas wartet, und wer auf etwas wartet, denkt nicht viel nach.
+
+Ein saisonaler Grund erhöht die Empfindlichkeit gerade jetzt: Die Feiertage und der Jahreswechsel sind die Hochzeit der Pakete, viele erwarten gleichzeitig mehrere Sendungen, da ist «die kleine Gebühr» auf ein erwartetes Paket für niemanden befremdlich, und jede Nachricht einzeln zu prüfen wird mühsam. Der Betrüger weiß: Hochbetrieb bedeutet weniger Aufmerksamkeit, nicht mehr.
+
+Was das Ministerium über den Kanal sagt, ist der praktisch wichtigste Teil der Warnung. Wenn der anerkannte Weg zur Zahlung der Gebühren das Postamt im Wohngebiet ist, dann widerspricht jede E-Mail, die eine Zahlung verlangt, dem Kanal, auch wenn sie von einer Adresse kommt, die der offiziellen ähnelt. Die daraus folgende Regel lautet nicht «prüfe die Nachricht», sondern «kenne den Kanal vorher», und sie ist leichter anzuwenden, weil sie keine technische Erfahrung braucht.
+
+Ein Detail verdient Hinweis: Die Absenderadresse lässt sich fälschen, und der Domainname kann sich um einen einzigen Buchstaben unterscheiden. Die Adresse zu prüfen reicht also nicht; was reicht, ist, dass der Nutzer von der offiziellen Website oder von einer bekannten Telefonnummer ausgeht und nicht von einem Link in einer Nachricht. Das ist der Unterschied zwischen dem Prüfen des Absenders und dem Prüfen des Ziels.
+
+Die Entscheidung, die braucht, wer eine solche Nachricht bekommt, lässt sich in fünf Schritten fassen. Erstens: den Link nicht öffnen und selbst die Versand-App oder die bekannte Postseite öffnen. Zweitens: im Postamt des Viertels oder beim Versandunternehmen, über das man gekauft hat, nachfragen, denn die direkte Frage beendet den Zweifel in einer Minute. Drittens: den Bestätigungscode auf keiner Seite eingeben, zu der man über eine Nachricht gelangt ist, und sich merken, dass die Bank den Code nicht auf einer anderen Seite verlangt. Viertens: die Nachricht melden, denn die Meldung baut die Sperrlisten auf. Fünftens: wenn man Daten eingegeben hat, sofort die Bank anrufen, um die Karte zu sperren und die Umsätze zu prüfen, und zwar durch Anrufen und nicht durch Antworten auf die Nachricht.
+
+Die zweite vergessene Gruppe ist die Stelle, deren Name missbraucht wird. Kuwait Post, Versand- und lokale Zustellunternehmen sehen ihre Namen in diesen Kampagnen benutzt und haben meist keinen schnellen Weg, jede neu angelegte ähnliche Domain zu verfolgen. Die Folge: Die offizielle Warnung wird das einzige verfügbare Werkzeug, und je klarer und einfacher sie ist, desto nützlicher, und je allgemeiner («sei vorsichtig»), desto weniger hilft sie.
+
+Was unbekannt bleibt: wie viele Menschen tatsächlich ihre Daten eingegeben haben, ob ein Netz festgenommen wurde, das diese Nachrichten verkauft, und ob die Telekomgesellschaften ähnliche Domains automatisch sperren. Fest steht, dass ein kuwaitisches Ministerium klar sagte, E-Mail sei kein Kanal für die Zahlung der Gebühren, die Zahlung erfolge in den Postämtern, und Nachrichten, die etwas anderes verlangen, stammten nicht von ihm.

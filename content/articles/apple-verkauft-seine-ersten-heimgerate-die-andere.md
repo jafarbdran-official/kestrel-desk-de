@@ -1,0 +1,39 @@
+---
+title: "Apple verkauft seine ersten Heimgeräte, die andere Firmen bauen: ein Schloss, eine Kamera und Daten, die Apple selbst nicht lesen kann"
+date: "2026-12-18"
+category: "Technik"
+slug: "apple-verkauft-seine-ersten-heimgerate-die-andere"
+summary: "Am 16. Dezember erklärte Apple, seine Apple Home Collection sei in ausgewählten Regionen in Apple Stores, im Online-Store und in der Apple-Store-App erhältlich. Die Kollektion wird nicht von Apple gebaut: Sie wurde mit LG Electronics und Schneider Electric entwickelt und umfasst eine Videotürklingel, eine Innenkamera, eine Außenkamera, eine Kamera mit Flutlicht, ein smartes Türschloss, ein smartes Thermostat und…"
+cover: "/assets/covers/apple-verkauft-seine-ersten-heimgerate-die-andere.webp"
+tags: ["Technik"]
+---
+
+Am 16. Dezember erklärte Apple, seine Apple Home Collection sei in ausgewählten Regionen in Apple Stores, im Online-Store und in der Apple-Store-App erhältlich. Die Kollektion wird nicht von Apple gebaut: Sie wurde mit LG Electronics und Schneider Electric entwickelt und umfasst eine Videotürklingel, eine Innenkamera, eine Außenkamera, eine Kamera mit Flutlicht, ein smartes Türschloss, ein smartes Thermostat und einen Temperatursensor. Es ist Apples erster Eintritt in den Markt für Haussicherheit unter eigener Marke und eigener App, mit Hardware, die die Namen zweier anderer Firmen trägt.
+
+LGs Videotürklingel hat zwei Kameras mit zwei getrennten Ansichten zugleich: eine 2,5K-Frontkamera für den Besuch und eine Full-HD-Kamera unten für Pakete, mit eingebautem Strahler und einem Klingelton über HomePod und HomeView. Die Innenkamera ist laut offizieller Beschreibung um Privatsphäre gebaut: Sie schwenkt beim Check-in nach oben und unten und schwenkt zurück und stellt die Überwachung ein, sobald das erste Haushaltsmitglied zurückkehrt; bewegen lässt sie sich von Hand oder in der Home-App. Die Außenkamera bietet farbige Nachtsicht bei wenig Licht und Selbstinstallation, und die Flutlichtkamera nutzt zwei adaptive Strahler, die bei Bewegung angehen. Das smarte Schloss unterstützt freihändiges Öffnen mit einem Hausschlüssel in Apple Wallet und erkennt ein kompatibles iPhone oder eine Apple Watch beim Näherkommen. Die Einrichtung dauert mit einem iPhone einen Tipp, und die Daten der Home-App sind laut Apple in iCloud Ende-zu-Ende verschlüsselt, sodass weder Apple noch LG noch Schneider darauf zugreifen können.
+
+Die erste Frage eines Lesers ist, warum Apple eine Kamera verkauft, die es nicht gebaut hat. Die Antwort liegt im Modell, dem das Unternehmen seit Jahren folgt. Apple will nicht alles machen; es will die Schicht sein, durch die jedes Gerät läuft: die App, die Einrichtung, die Verschlüsselung, die Berechtigungen, das Abo. Wenn LG das Schloss und Schneider das Thermostat baut, bekommt Apple den Markt ohne Fabrik, und beide Partner erreichen Millionen iPhone-Nutzer. Das Modell kennt man von CarPlay und von der Health-App, wo Apple die Oberfläche ist und andere die Daten liefern.
+
+Das Modell hat Kosten, die der Käufer trägt. Wenn das Schloss ausfällt, ist LG die erste verantwortliche Partei, LG liefert das Sicherheitsupdate, und die Datenschutzerklärung teilt sich zwischen zwei und womöglich drei Firmen. Wer das Gerät gewählt hat, weil Apples Name darauf steht, mag annehmen, Apple repariere und aktualisiere es. Was Apple tatsächlich zusichert, ist, dass das Gerät mit der Home-App funktioniert und ihre Anforderungen erfüllt und dass die Daten der App verschlüsselt sind, nicht dass die Hardware fehlerfrei ist.
+
+### Was Ende-zu-Ende-Verschlüsselung bedeutet und was nicht
+
+Der wichtigste Satz der Ankündigung ist, dass die Daten der Home-App in iCloud Ende-zu-Ende verschlüsselt sind. Praktisch heißt das: Clips und Bilder, die in die Cloud gelangen, können weder von Apple noch von LG noch von Schneider entschlüsselt werden, und ein Dritter, der Apple danach fragt, bekommt sie nicht so, wie er unverschlüsselte Sicherungen bekommen könnte. Das ist ein echter Unterschied zwischen einer Kamera, deren Material auf einem Server landet, den ein Mitarbeiter öffnen könnte, und einer Kamera, deren Schlüssel niemand sonst hat.
+
+Doch Ende-zu-Ende-Verschlüsselung schützt Daten auf dem Transportweg und in der Cloud. Sie schützt nicht die Kamera. Nutzt das Konto der Kamera im Heimnetz ein Standardpasswort, oder ist die Firmware alt und trägt eine bekannte Lücke, hält die Cloud-Verschlüsselung niemanden auf, der bereits im lokalen Netz ist. Und jede Funktion, die auf KI-Analyse von Bildern beruht, braucht einen Ort zur Verarbeitung: Läuft die Analyse auf dem Gerät oder einem HomePod, verlässt das Material das Haus nicht; läuft sie in der Cloud, bleibt die Frage berechtigt, wer das erste Bild sieht, auch mit Verschlüsselung, denn Verschlüsselung schützt Daten vor dem, der sie speichert, nicht vor dem, der sie verarbeitet.
+
+### Eine Kamera im Haus: Fragen vor dem Kauf
+
+Vor Preis und Datenblatt hat jeder, der eine Kamera ins Haus holt, Fragen, die eine Pressemitteilung selten beantwortet. Wer kann den Livestream sehen? Wird alles aufgezeichnet oder nur bei Bewegung? Wie viele Tage werden Clips aufbewahrt? Lässt sich der Stream mit einem anderen Haushaltsmitglied teilen, und kann dieser Zugang später entzogen werden? Was passiert, wenn ein Handwerker oder Gast kommt, und wer sagt ihm, dass die Kamera läuft? Kann die Kamera mit einem Versicherer oder Dritten verknüpft werden, und wer stimmt dem zu? Und gibt es einen zugesagten Zeitraum für Sicherheitsupdates, denn eine Kamera, die fünf Jahre keinen Patch bekommt, wird zu einem alten Gerät im Heimnetz?
+
+Diese Fragen sind nicht Apples allein, aber dass Apple mit einem Privatsphäre-Versprechen in den Markt eintritt, hebt den Standard dessen, was Käufer erwarten dürfen. Wer für „Daten, die niemand sehen kann“ zahlt, hat Anspruch zu wissen, wo sie verarbeitet werden, wer den Schlüssel hält und was passiert, wenn jemand die Firma um die Daten bittet.
+
+Der Markt für Haussicherheitskameras gehörte Ring, Nest, Arlo und anderen, die meisten auf Monatsabos und Analysediensten gebaut. Apples Eintritt mit zwei Industriepartnern verschiebt den Wettbewerb von der Zahl der Funktionen zum Versprechen von Privatsphäre und iPhone-Integration. Doch der Satz, der alles entscheidet, lautet „in ausgewählten Regionen“. Apple nannte keine Regionen, keine Preise außerhalb der USA und kein Datum für andere Märkte. Praktisch wird ein Käufer in der arabischen Region diese Geräte in den kommenden Wochen nicht im Regal finden, und wer eines importiert, muss Sprachsupport, Garantie und Service prüfen.
+
+Die Ankündigung enthält keinen Preis pro Gerät, kein Detail zum Speicher-Abo, kein Wort zur Unterstützung von Matter, dem Standard, mit dem eine App Geräte verschiedener Hersteller steuert, und keine Aussage dazu, wie lange Software unterstützt wird. Apple sagt auch nicht, dass die Geräte im Nahen Osten erhältlich sind. Das sind keine Nebensächlichkeiten: Der Support-Zeitraum entscheidet die Lebensdauer eines Sicherheitsgeräts, und Matter entscheidet, ob es in Jahren noch funktioniert, wenn man Telefon oder Plattform wechselt.
+
+Wer eine neue Hauskamera erwägt, aus dieser Kollektion oder einer anderen, tut fünf Dinge vor dem Bezahlen: entscheiden, wer den Stream wirklich sehen muss, vollständige Verschlüsselung der Aufnahmen verlangen, klären, wie lange Clips aufbewahrt werden und wer sie löschen kann, schriftlich fragen, wie lange Sicherheitsupdates laufen, und am ersten Tag Netzwerk- und Gerätepasswörter ändern. Die Firma, die das Gerät baut, zählt, aber mehr zählt, wer den Schlüssel hält und wer ihn in einem Jahr aktualisiert.
+
+Mehr auf dieser Website: der russische Versuch gegen Signal-Konten, Orlens Raffinerien und die größten Banken Koreas.
+
+Auch auf Arabisch: النسخة العربية · und auf Englisch: English version.

@@ -1,0 +1,39 @@
+---
+title: "Ein Analysewerkzeug, das eine Krankenakte mitführte: das Leck bei Leafwell beginnt mit einer Kopie außerhalb der Kontrollen der Patientenakte"
+date: "2026-12-19"
+category: "Technik"
+slug: "ein-analysewerkzeug-das-eine"
+summary: "Am 18. Dezember erklärte Leafwell in einer von PR Newswire verbreiteten Mitteilung, es habe begonnen, Betroffene über einen Sicherheitsvorfall zu informieren, nachdem am 10. September entdeckt worden war, dass ein unbefugter Dritter eine Lücke in Metabase ausgenutzt hatte, einer Analyseanwendung eines Drittanbieters, die das Unternehmen im Betrieb nutzt."
+cover: "/assets/covers/ein-analysewerkzeug-das-eine.webp"
+tags: ["Technik"]
+---
+
+Am 18. Dezember erklärte Leafwell in einer von PR Newswire verbreiteten Mitteilung, es habe begonnen, Betroffene über einen Sicherheitsvorfall zu informieren, nachdem am 10. September entdeckt worden war, dass ein unbefugter Dritter eine Lücke in Metabase ausgenutzt hatte, einer Analyseanwendung eines Drittanbieters, die das Unternehmen im Betrieb nutzt. Die Untersuchung habe gezeigt, dass der unbefugte Dritte am 10. August Daten aus der Metabase-Umgebung von Leafwell erlangte, und am 19. Oktober habe man festgestellt, dass diese Daten personenbezogene Informationen und geschützte Gesundheitsdaten enthielten.
+
+Leafwell betreibt keine eigenen Kliniken; es erbringt Verwaltungs- und Technologiedienste für Praxen, die unter anderen Namen arbeiten, und die Mitteilung nannte drei davon. Dieses Detail zählt, weil der Patient, der den Hinweis erhält, von Leafwell vielleicht nie gehört hat, mit einer kleinen Praxis mit lokalem Namen zu tun hatte und annimmt, seine Daten lägen nur dort. Die Gruppe, die glaubt, weit weg zu sein, weil sie das Unternehmen nicht kennt, sollte die Mitteilung zuerst lesen.
+
+Die zweite Gruppe sind jene, die annehmen, die Krankenakte sei im Krankenhaussystem eingeschlossen. Analysewerkzeuge sind keine Verwaltungsdekoration; sie müssen direkt aus Geschäftsdatenbanken lesen, um ihre Berichte zu erzeugen, was heißt: sie besitzen ein Konto mit Lesezugriff auf Patientendaten. Wird das Werkzeug kompromittiert, ist nicht zwingend das Original getroffen, sondern die für Berichte gebaute Kopie, und diese Kopie unterliegt meist nicht denselben Kontrollen wie die Krankenakte, nicht derselben Zugriffsprotokollierung und nicht derselben Datenschutz-Folgenabschätzung.
+
+Die Mitteilung erklärte, potenziell betroffen seien Namen, Geburtsdaten, Sozialversicherungsnummern, Führerscheinnummern, medizinische Informationen, E-Mail-Adressen und Kontopasswörter. Das Vorhandensein von Passwörtern verdient eine Pause, denn es ändert die Art des Vorfalls: von gestohlener Identität zu gestohlenem Zugang. Wer ein Passwort für ein Konto in einem Gesundheitssystem erhält, muss den Patienten gar nicht imitieren; er kann sich als ihn anmelden, und das ist ein anderer Schaden, den Kreditüberwachung nicht abdeckt.
+
+Die Mitteilung ergänzte, das Unternehmen habe den Vorfall den Bundesbehörden gemeldet, die Sicherheit in seiner Metabase-Umgebung verstärkt, am 17. Dezember mit der Benachrichtigung per E-Mail oder Post begonnen und biete Betroffenen mit Sozialversicherungs- oder Führerscheinnummern Kreditüberwachung und Betrugshilfe über TransUnion, mit einem eigenen Callcenter.
+
+Nach einer Auswertung der bei Generalstaatsanwälten mehrerer US-Bundesstaaten eingereichten Meldungen erreichte die Zahl der Betroffenen 441.079 Menschen, darunter 42.511 in Massachusetts und 9.200 in Texas, und die Meldungen nennen auch Passnummern und Postadressen, mit einem Vorfallfenster vom 10. bis 11. August. Das sind die offiziellen Meldungen und nicht die Mitteilung, und der Unterschied zwischen beiden Quellen sollte genannt werden, weil das Unternehmen in seiner Mitteilung keine Zahl nannte.
+
+Die Chronologie ist der wichtigste Teil dieses Vorfalls: Vorfall am 10. August, Entdeckung am 10. September, Feststellung der Gesundheitsdaten am 19. Oktober, Benachrichtigung am 17. Dezember. Das sind rund 129 Tage zwischen Vorfallfenster und Benachrichtigungsdatum in einigen Meldungen. Der Zeitraum ist kein Beweis für Nachlässigkeit, denn gemischte Daten zu prüfen dauert, aber er bedeutet, dass Patienten vier Monate lebten, ohne zu wissen, dass ihre Akten woanders lagen.
+
+Die Entscheidung, die ein betroffener Patient braucht, lässt sich in drei Schritten fassen. Erstens: verstehen, was tatsächlich offengelegt wurde: Name, Geburtsdatum, Sozialversicherungsnummer und medizinische Informationen, eine Kombination, die ausreicht, um in jeder neuen Praxis jemanden zu imitieren. Zweitens: beim eigenen Behandler eine Aufstellung der medizinischen Informationen anfordern, um zu bestätigen, dass es keine Besuche und Rezepte gibt, die man nicht angefordert hat, denn das ist die einzige echte Erkennung von medizinischem Identitätsdiebstahl. Drittens: das Passwort ändern, wenn man ein Konto in einem verknüpften Gesundheitsportal hat, und für jedes ein anderes nutzen, weil die Liste selbst sagt, dass Passwörter in den Daten waren.
+
+Die Entscheidung, die ein Sicherheitsverantwortlicher in einer größeren Gesundheitsorganisation braucht, ist schwieriger. Er muss jedes Analyse- oder Berichtswerkzeug inventarisieren, das ein Lesekonto auf Patientendaten hat, und bei jedem fragen: braucht es wirklich Namen und Sozialversicherungsnummern, oder genügen pseudonyme Kennungen? Und er muss festlegen, wer das Zugriffsprotokoll dieses Werkzeugs beobachtet, denn ein Werkzeug, das niemand beobachtet, wird zu einer zweiten Kopie der Krankenakte ohne den Schutz der Krankenakte.
+
+Es gibt eine Lehre über die Natur der Lücke. Die Mitteilung sagt, die Lücke sei in Metabase gewesen, und nennt weder Nummer noch Version noch Form der Ausnutzung. Diese Auslassung ist kein journalistisches Detail, sondern ein praktisches Problem für jede andere Organisation, die dasselbe Werkzeug nutzt: wer die Mitteilung liest, kann nicht sagen, ob er betroffen ist, welche Version zu patchen ist oder wonach in den Protokollen zu suchen ist. Ein Unternehmen, das eine Mitteilung ohne diese Details veröffentlicht, schützt seinen Ruf und nicht die Branche.
+
+Die zweite vergessene Gruppe sind die kleinen Praxen, die bei dem Unternehmen gebucht haben. Sie haben kein Sicherheitsteam, wissen nicht, dass ein Analysewerkzeug Krankenakten mitführen kann, und waren an einer technischen Entscheidung in einem anderen Unternehmen nicht beteiligt. Wenn das Leck passiert, steht der Patient zwischen einer Praxis, die sagt, der Anbieter sei verantwortlich, und einem Anbieter, der sagt, die Praxis sei verantwortlich für die Daten.
+
+Der Blickwinkel der Benachrichtigung verdient eine Pause. Die Mitteilung kam am 18., die Benachrichtigung begann am 17., und die staatlichen Meldungen erschienen am selben Tag. Das ist aus Compliance-Sicht präzise, bedeutet aber auch, dass der Hinweis die Menschen erreichte, bevor sie wussten, ob ihre Daten genutzt wurden, weil das Unternehmen sagte, es habe keinen Grund anzunehmen, dass die Informationen missbraucht wurden. Das ist rechtlich korrekt formuliert und praktisch wenig nützlich.
+
+Was unbekannt bleibt, muss gesagt werden: welche Metabase-Lücke ausgenutzt wurde, ob die geleakten Passwörter genutzt wurden, wie viele Praxen tatsächlich betroffen sind und ob Aufsichtsbehörden wegen der Verzögerung der Benachrichtigung ein Verfahren eröffnen. Fest steht: ein Analysewerkzeug bei einem Verwaltungsdienstleister führte Sozialversicherungsnummern, Patientenakten und Passwörter mit, der Einbruch dauerte mindestens einen Tag, und der Weg vom Vorfall zum Hinweis dauerte vier Monate.
+
+Mehr auf dieser Seite: Quest Diagnostics und 2,45 Millionen, Bunnings und siebzigtausend Datensätze und der Vertrag, der im Oktober endete.
+
+Auch auf Arabisch: النسخة العربية · und auf Englisch: English version.

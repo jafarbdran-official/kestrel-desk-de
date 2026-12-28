@@ -1,0 +1,31 @@
+---
+title: "Eine Muttergesellschaft, drei Marken, eine E-Mail: Was die CDS-Superstores-Panne für The Range, Wilko und Homebase bedeutet"
+date: "2026-12-17"
+category: "Technik"
+slug: "eine-muttergesellschaft-drei-marken-eine-e-mail-was"
+summary: "Am 16. Dezember teilte CDS Superstores, die Muttergesellschaft der britischen Ketten The Range, Wilko und Homebase, ihren Kunden per E-Mail mit, ein unbefugter Dritter habe auf ihre Systeme zugegriffen und Informationen zu Online-Konten und Bestellungen seien kompromittiert worden, so die BBC."
+cover: "/assets/covers/eine-muttergesellschaft-drei-marken-eine-e-mail-was.webp"
+tags: ["Technik"]
+---
+
+Am 16. Dezember teilte CDS Superstores, die Muttergesellschaft der britischen Ketten The Range, Wilko und Homebase, ihren Kunden per E-Mail mit, ein unbefugter Dritter habe auf ihre Systeme zugegriffen und Informationen zu Online-Konten und Bestellungen seien kompromittiert worden, so die BBC. Das Unternehmen erklärte, es habe die betroffenen Systeme sofort abgeschaltet und den unbefugten Zugriff blockiert, Sicherheitsspezialisten hinzugezogen, und die Systeme aller drei Firmen liefen nun wieder normal.
+
+Die BBC listete die möglicherweise kompromittierten Daten auf und schrieb, sie unterschieden sich je nach Händler, bei dem der Kunde eingekauft habe: Namen, E-Mail-Adressen, Telefonnummern, Liefer- und Rechnungsanschriften, Name des Karteninhabers, Ablaufdatum, Kartentyp und maskierte Kartennummern. Sie ergänzte, das Unternehmen habe erklärt, gespeicherte Passwörter seien verschlüsselt, rate Kunden aber, sie zu ändern, und zwar überall, wo sie verwendet wurden, und vollständige Kartennummern, Sicherheitscodes, Kontonummern und Bankleitzahlen seien nicht betroffen.
+
+Der Vorfall verdient Aufmerksamkeit, weil er die Struktur des britischen Einzelhandels heute beschreibt und nicht den Vorfall eines Ladens. Drei Marken, die ein Kunde für getrennt hält, sind in Wahrheit ein Unternehmen mit einer Kundenbasis, einer Bestellplattform und einem technischen Team. Wird die Plattform kompromittiert, ist auch die Botschaft an den Kunden eine einzige, und das ist selbst eine Information, die viele Kunden vor heute nicht hatten.
+
+Die technische Bedingung, die diese Daten sammelbar machte, ist, dass der Laden sie zum Arbeiten braucht. Name des Karteninhabers, Ablaufdatum, Kartentyp und die letzten vier Ziffern werden für Abgleich, Betrugsprävention und Kundenservice genutzt und meist vom Händler oder seinem Zahlungsdienstleister gespeichert. Es sind keine vollständigen Zahlungsdaten, weshalb Mitteilungen sie als maskiert beschreiben. Sie als maskiert zu beschreiben macht sie aber nicht wertlos, denn zusammen mit Name, Anschrift und Telefonnummer genügen sie, um einen Anruf zu bauen, der klingt, als komme er vom Laden.
+
+Die Gruppe, die sich für nicht betroffen hält, ist zuerst in Gefahr: der Kunde, der sagt, seine Karte sei nicht gestohlen worden. Das Risiko ist hier kein direkter Kartenkauf, sondern Identitätstäuschung: eine Nachricht oder ein Anruf, der eine echte Bestellung nennt, die letzten vier Ziffern zitiert und um Bestätigung, eine kleine Zahlung oder eine „Reaktivierung“ bittet. Ein Kunde, der weiß, dass die letzten vier Ziffern und das Ablaufdatum echt sind, wird kaum glauben, dass der Anrufer ein Betrüger ist.
+
+Die Entscheidung für die Muttergesellschaft betrifft nicht die Mitteilung, sondern die Architektur. Erstens: Zahlungsdaten von Kontodaten trennen, damit die Kompromittierung der Bestellplattform nicht die Kompromittierung der Kartendaten ist. Zweitens: eine einzige Aufzeichnung darüber, welche Marken dieselbe Plattform nutzen, denn ein Kunde, der drei Mitteilungen von drei Marken erhält, versteht nicht, dass es ein Unternehmen ist; er denkt, drei Läden seien an einem Tag betroffen worden. Drittens: in den Vertrag mit dem Zahlungsdienstleister schreiben, wer wen wann benachrichtigt, denn ein Vorfall, der drei Marken betrifft, braucht Koordination statt drei Presseerklärungen.
+
+Eine Frage zum Vertrauen zwischen Marken lässt sich ergänzen. Eine Gruppe, die eine bekannte Marke kauft, erbt deren Kunden und deren Daten, aber nicht unbedingt das Schutzniveau, das diese Marke hatte. Konsolidierung ist im britischen Einzelhandel zur Regel geworden, und mit jeder Fusion wandern alte Datenbanken auf eine neue Plattform, verschmelzen mit anderen und werden zu einem größeren Ziel. Das sagt keine Kundenmitteilung, weil es keine Nachricht über den Vorfall ist, sondern über die Struktur des Marktes.
+
+Die Passwortseite verdient eine Pause. Das Unternehmen sagte, Passwörter seien verschlüsselt, was technisch korrekt ist, aber nicht bedeutet, dass sie sicher sind. Verschlüsselung schützt ein Passwort davor, direkt gelesen zu werden, schützt es aber nicht vor einem Offline-Knackversuch, wenn es schwach ist, und löst das Problem der Wiederverwendung nicht. Deshalb ist der Rat, es überall zu ändern, richtig und zugleich ein Eingeständnis, dass der Vorfall Konten über den Laden hinaus erreichen kann.
+
+Was ein Kunde tun sollte, ist konkret. Erstens: das Passwort beim Händler und überall sonst ändern, wo es verwendet wurde. Zweitens: jede Nachricht oder jeden Anruf zu einer Bestellung, einer Rücksendung oder einem Zahlungsproblem als verdächtig behandeln, welcher Name auch erscheint. Drittens: die Website direkt öffnen statt über einen Link. Viertens: den Kontoauszug beobachten, nicht weil die Karte gestohlen wurde, sondern weil die Angaben nun Material für eine Identitätstäuschung sind, die mit einem Anruf beginnt.
+
+Was nicht bekannt ist, sollte gesagt werden: Das Unternehmen hat die Zahl der betroffenen Kunden nicht offengelegt, ebenso wenig, wie die Systeme erreicht wurden oder wie lange der Zugriff dauerte, und nicht, ob die Daten zum Verkauf angeboten wurden. Belegt ist, dass drei Marken unter einem Unternehmen über eine Plattform erreicht wurden, dass die Mitteilung die Kunden von der Muttergesellschaft erreichte, und dass die weitere Lehre lautet: Der Einzelhandel läuft heute auf gemeinsamen Plattformen, also ist die Sicherheit eines Ladens nicht mehr seine eigene Sache, sondern die aller, die dieselbe Plattform nutzen.
+
+Mehr auf dieser Website: die Panne bei der Bewertungsplattform Yotpo, das Leck bei Yodobashi und der Vorfall bei der Artea Bank.

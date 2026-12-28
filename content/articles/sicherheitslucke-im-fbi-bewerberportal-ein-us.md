@@ -1,0 +1,31 @@
+---
+title: "Sicherheitslücke im FBI-Bewerberportal: Ein US-Abgeordneter sagt, Daten von 100.000 Menschen seien gestohlen worden, und nennt einen zweiten Vorfall Vertuschung"
+date: "2026-12-13"
+category: "Technik"
+slug: "sicherheitslucke-im-fbi-bewerberportal-ein-us"
+summary: "Der US-Abgeordnete Jamie Raskin, der ranghöchste Demokrat im Justizausschuss des Repräsentantenhauses, der den Angriff untersucht, erklärte am Donnerstag, 10. Dezember, ein Cyberangriff im September auf das Federal Bureau of Investigation (FBI) habe Angreifern ermöglicht, die persönlichen Daten von mindestens 100.000 Menschen zu stehlen, und warf FBI-Direktor Kash Patel vor, einen zweiten Datenvorfall zu vertuschen."
+cover: "/assets/covers/sicherheitslucke-im-fbi-bewerberportal-ein-us.webp"
+tags: ["Technik"]
+---
+
+Laut Raskins Schreiben umfassen die gestohlenen Daten Sicherheitsüberprüfungsakten von Mitarbeitenden des Weißen Hauses, Bundesrichtern, Kongressmitarbeitenden und FBI-Agenten. Das sind keine gewöhnlichen Identifikationsdaten: Eine Überprüfungsakte enthält meist eine vollständige Geschichte von Ermittlungen, Referenzen, Beziehungen, Schulden und Mitgliedschaften, und schon ihre Offenlegung kann einen Menschen jahrelang unter direkten Erpressungsdruck setzen.
+
+Der von der Behörde eingeräumte Angriff richtete sich auf ihr Karriere- und Bewerbungsportal und führte dazu, dass sie einen „Cybersicherheitsvorfall" erklärte, eine Einstufung, die die gesetzliche Pflicht auslöst, die Aufsichtsgremien des Kongresses zu informieren. Laut TechCrunch stahl die Hacker- und Erpressergruppe ShinyHunters die 100.000 Personalakten aus dem Portal, indem sie eine nicht gepatchte Schwachstelle der Website ausnutzte. Die Gruppe hatte TechCrunch zuvor erklärt, sie wolle kein Lösegeld von der Behörde für das Zurückhalten der Daten, sondern dass das FBI angeblich falsche Informationen über sie korrigiert.
+
+Dem Schreiben zufolge enthalten die Daten Namen, Adressen, Berufsbezeichnungen und Sozialversicherungsnummern. Diese Kombination ist der Rohstoff für Identitätsbetrug: Name, Adresse und Berufsbezeichnung reichen, um Vertrauen aufzubauen, und eine Sozialversicherungsnummer reicht, um Konten zu eröffnen, Leistungen zu beantragen oder Verifizierungsfragen anderswo zu bestehen.
+
+Der zweite Vorfall ist der schwerere. Raskin sagt, ein Vorfall im November habe das National Crime Information Center getroffen, eine vom FBI betriebene Datenbank mit mehr als 18 Millionen Datensätzen zu Personen und vermissten Kindern, die von Polizei und Bundesstaatsanwälten genutzt wird. Er erklärt, dieser Vorfall sei nie förmlich offengelegt worden, und der Justizausschuss habe „Informationen erhalten, die darauf hindeuten, dass FBI-Direktor Kash Patel das FBI-Personal anwies, nichts schriftlich festzuhalten über eine Untersuchung des November-Vorfalls in der nationalen Verbrechensdatenbank". Raskin forderte den Direktor auf, zu beiden Vorfällen auszusagen.
+
+Ein FBI-Sprecher verwies TechCrunch auf einen Tweet, in dem die Behörde erklärte, den Kongress vor der gesetzlichen Frist informiert zu haben. Die Behörde hat weder die Zahlen noch die Darstellung des Schreibens bestritten und keine öffentliche Erklärung dazu geliefert, wie viele Menschen betroffen waren oder welche Art von Daten aus dem Bewerberportal entnommen wurde.
+
+Es gibt einen politischen Kontext, der hier wichtig ist: Die Geschichte lässt sich nicht von den Budgetkürzungen trennen, die US-Cyberabwehrinstitutionen erlebt haben. Raskins Schreiben beschreibt den ungepatchten Server unter Berufung auf TechCrunch als Teil einer „Reihe von Fehlern" angesichts der Kürzungen der Regierung bei der Cyberabwehr des Landes, einschließlich Stellenstreichungen bei der Cybersicherheits- und Infrastruktursicherheitsbehörde. Diese Lesart mag politisch sein, doch was nicht politisch ist, ist das technische Ergebnis: ein ungepatchtes Regierungsportal und die Daten von 100.000 Menschen bei einer kriminellen Gruppe.
+
+Wenn das Schreiben zutrifft, ist die wichtigste Frage nicht, wie viele Datensätze im nationalen Zentrum liegen, sondern welche Art von Zugriff erlangt wurde. Eine Datenbank dieser Größe dient der Identitätsprüfung bei einer Festnahme, der Suche nach Personen und vermissten Kindern und der Prüfung von Vorstrafen. Unbefugter Zugriff öffnet die Tür zu falschen Abfragen oder zu jemandem, der weiß, was die Polizei über ihn weiß. Das ist gefährlicher als das Durchsickern einer Namensliste, weil es die Sicherheit von Menschen berührt, die noch unter Schutz oder in Ermittlungen stehen.
+
+In beiden Fällen ist der Unterschied zwischen einem offengelegten und einem verschwiegenen Vorfall nicht kosmetisch. Offenlegung gibt Betroffenen die Chance, Passwörter zu ändern, Konten zu beobachten und den Betrug zu erwarten, der Monate später kommt, und sie ist auch das, was die betroffene Organisation zwingt, den Fehler zu beheben. Verzögerung, aus welchem Grund auch immer, verlängert die Zeit, in der ein Mensch ahnungslos exponiert ist, und genau diese Zeit nutzen Angreifer.
+
+Für einen Leser außerhalb der Vereinigten Staaten liegt der Wert dieses Vorfalls darin, dass er neu definiert, was eine „vertrauenswürdige Stelle" ist. Menschen lernen, Regierungswebsites mehr zu vertrauen als anderen, und ihre vollständigen Daten ohne Zögern herauszugeben. Dieser Vorfall zeigt, dass eine Regierung wie jede Organisation mehr Daten hält, als sie braucht, und sie mit ungleicher Ernsthaftigkeit schützt. Das heißt nicht, rechtmäßige staatliche Anfragen zu verweigern, aber es heißt zu fragen: Welche Stelle fragt, braucht sie das wirklich, wie wird es gespeichert, und was passiert mit mir, wenn es abfließt.
+
+Ein letzter Punkt verdient Aufmerksamkeit: Die Gruppe hinter dem Angriff verlangte kein Geld. Sie verlangte eine öffentliche Korrektur. Das ist eine Art Erpressung, die in Vorfallberichten nie auftaucht, weil Unternehmen und Behörden Verluste in Geld statt in Reputation messen. Wenn das Motiv eines Angreifers politisch oder persönlich ist, funktioniert die übliche Sicherheitsarithmetik, die ein Lösegeld gegen die Kosten der Wiederherstellung abwägt, nicht mehr.
+
+Automatische Übersetzung des Originals; nicht von einem menschlichen Redakteur gegengelesen. Die arabische Ausgabe ist die maßgebliche Fassung.

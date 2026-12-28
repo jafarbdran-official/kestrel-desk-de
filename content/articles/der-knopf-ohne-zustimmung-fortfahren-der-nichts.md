@@ -1,0 +1,37 @@
+---
+title: "Der Knopf «ohne Zustimmung fortfahren», der nichts aufhält: sieben Millionen Euro gegen Fnac Darty"
+date: "2026-12-20"
+category: "Technik"
+slug: "der-knopf-ohne-zustimmung-fortfahren-der-nichts"
+summary: "Am 22. Oktober verhängte die französische Datenschutzbehörde CNIL eine Geldbuße von sieben Millionen Euro gegen die Unternehmen Fnac Darty Participations et Services und Fnac Direct, sechs Millionen gegen das erste und eine gegen das zweite, wegen Verstoßes gegen die Regeln zur Nachverfolgung in ihrer mobilen App, und veröffentlichte ihre Entscheidung am 29."
+cover: "/assets/covers/der-knopf-ohne-zustimmung-fortfahren-der-nichts.webp"
+tags: ["Technik"]
+---
+
+Am 22. Oktober verhängte die französische Datenschutzbehörde CNIL eine Geldbuße von sieben Millionen Euro gegen die Unternehmen Fnac Darty Participations et Services und Fnac Direct, sechs Millionen gegen das erste und eine gegen das zweite, wegen Verstoßes gegen die Regeln zur Nachverfolgung in ihrer mobilen App, und veröffentlichte ihre Entscheidung am 29. desselben Monats, so ihre offizielle Mitteilung und eine Analyse des juristischen Zentrums iridik vom 18. Dezember.
+
+Der in der Entscheidung beschriebene Sachverhalt ist einfach und zugleich beunruhigend. Nach einer Beschwerde des Vereins None of Your Business prüfte die Behörde im März 2024 die mobile App und stellte fest, dass die App einen Tracker verwendete, dem die Nutzer nicht zugestimmt hatten, und dass sie Verlauf, Suchverlauf und Kaufverlauf erfasste, um Produktempfehlungen anzuzeigen und den Empfehlungsalgorithmus zu trainieren. Und wichtiger: Es wurden Anfragen über eine Programmierschnittstelle an eine Domain eines Dritten gesendet, mit einer von Fnac vergebenen Kennung des Nutzers und Angaben zu seiner Aktivität, darunter die angesehenen Produkte.
+
+Der Satz, der die Art des Verstoßes bestimmt, lautet, dass dies «sogar nach dem Klick auf den Knopf ohne Zustimmung fortfahren» geschah. Die App bot dem Nutzer also eine Option, zeichnete seine Wahl auf und handelte dann, als wäre sie nicht erfolgt. Das ist schwerer als das Fehlen einer Option, weil die Option dem Nutzer ein Gefühl von Kontrolle gibt, dem nichts entspricht, und die Datenerhebung als zugestimmt erscheinen lässt.
+
+Die technische Bedingung, die das ermöglichte, ist die Trennung von Oberfläche und Anfrage. Der Knopf liegt in der Darstellungsschicht, die Anfrage geht aus einer anderen Schicht hinaus, und nichts zwingt die zweite, die Entscheidung der ersten zu lesen. Wenn der Zustand der Einwilligung nicht an einer Stelle gespeichert ist, die jeder liest, der eine Anfrage sendet, wird die Einwilligung zu einer Form auf dem Bildschirm und nicht zu einer Bedingung im System. Das beschrieb die Behörde als Missachtung der erklärten Wahl.
+
+Die Behörde wies zwei Argumente der Unternehmen zurück. Erstens, sie hätten den Tracker als für den Dienst notwendige Navigationshilfe betrachtet; die Behörde antwortete, ein Tracker mit mehreren Zwecken sei nicht von der Einwilligung befreit, es sei denn, keiner seiner Zwecke brauche sie, und die «ähnlichen» Produkte seien mit anderen Zwecken in einem einzigen Tracker vermischt worden. Zweitens, der rechtliche Rahmen sei komplex und die Empfehlung der Behörde zu Apps erst im September 2024 erschienen, während die Prüfung im März 2024 stattfand; die Behörde antwortete, ihre Doktrin zu Trackern reiche auf 2013 und 2020 zurück, und der Verstoß sei nicht neu.
+
+Die Unternehmen fügten hinzu, sie hätten mit der Behörde kooperiert und das strittige Werkzeug am 19. und 20. Dezember 2024 abgeschaltet und im Januar 2025 durch ein neues ersetzt. Die Behörde akzeptierte das nicht als Grund für einen Erlass der Sanktion und erklärte, Erfüllung nach einem klaren Verstoß lösche den Verstoß nicht, und die Unternehmen hätten nicht belegt, dass das neue Werkzeug die Einwilligung dort erfasst, wo sie nötig ist. Deshalb fügte die Behörde ein Zwangsgeld hinzu: Die Unternehmen müssen innerhalb eines Monats nach Bekanntgabe der Entscheidung belegen, dass das neue Werkzeug die Einwilligung respektiert, sonst zahlen sie 10.000 Euro für jeden Tag Verzug.
+
+Dieses Taggeld ist der Teil, der Beachtung verdient, weil es die Art der Sanktion ändert. Eine feste Geldbuße wird gezahlt und vergessen, ein Taggeld macht das Nichtbelegen teurer als die Reparatur und verlagert die Last auf das Unternehmen: Nicht die Behörde muss belegen, dass das Werkzeug schlecht ist, sondern das Unternehmen, dass es gut ist.
+
+Die Entscheidung erging zudem in einem weiteren Zusammenhang, der Erwähnung verdient, weil ihre isolierte Lektüre irreführt. Laut der Analyse verhängte die französische Behörde 2025 einundzwanzig Sanktionen zu Trackern, etwa ein Viertel aller ihrer Sanktionen, was bedeutet: ein ständiges Feld des Eingreifens, kein Einzelfall. Im Oktober 2026 nahm der Rat der Europäischen Union eine Position an, die die Regulierung von Trackern in der E-Privacy-Richtlinie belässt, mit erweiterten Ausnahmen und einer Frist von vier Monaten vor jeder neuen Anfrage nach einer Ablehnung. Im November 2026 schlug die Kommission ein «Gesetz für digitale Fairness» vor, das irreführende Oberflächen ausdrücklich verbietet, was Einwilligungsbalken ins Verbraucherrecht bringen könnte.
+
+Das heißt: Was die französische Behörde im Oktober sanktionierte, ist keine alte Regel, die man vergisst, sondern eine Regel, die Europa aus einem anderen Blickwinkel verschärft. Und die Regel selbst lässt sich in einem Satz fassen: Die Ablehnung muss respektiert und nicht nur angezeigt werden.
+
+Die Entscheidung, die ein Produktverantwortlicher in einer App oder auf einer Website braucht, lässt sich in vier Schritten fassen. Erstens: Der Zustand der Einwilligung ist ein einziger Wert, den jede Komponente liest, die eine Anfrage sendet, und kein Knopf auf dem Bildschirm. Zweitens: den Zustand wirklich prüfen: Die prüfende Person drückt «ablehnen» und beobachtet dann den Netzwerkverkehr, denn der einzige ehrliche Test ist, was das Gerät verlässt. Drittens: keine mehreren Zwecke in einem Tracker vermischen, denn die Vermischung hebt die Ausnahme für alle Zwecke auf. Viertens: die Reparatur mit Belegen dokumentieren, denn Aufsichten verlangen Nachweis, nicht Versprechen.
+
+Die Gruppe, die sich in Sicherheit wähnt, ist die App, die einen Einwilligungsbalken «der Form halber» zeigt: klarer Zustimmungsknopf, kleinerer Ablehnungsknopf, langer Text. Die Entscheidung sagt: Gemessen wird nicht die Form, sondern das Verhalten danach. Und ein Balken, der ausgewogen wirkt und hinter dem ein Tracker steht, der die Entscheidung nicht liest, ist schlimmer als ein schlechter Balken, weil er Daten sammelt und zugleich Respekt vortäuscht.
+
+Was unbekannt bleibt: ob die Unternehmen Widerspruch eingelegt haben, ob sie im gesetzten Monat belegt haben, dass das neue Werkzeug die Einwilligung respektiert, und ob das Taggeld verhängt wird. Fest steht, dass ein Tracker nach der Ablehnung des Nutzers Daten an einen Dritten sendete, dass die Behörde die Argumente «Dienstnotwendigkeit» und «komplexer Rahmen» zurückwies, dass die Sanktion sieben Millionen Euro mit täglicher Drohung beträgt und dass der Maßstab, mit dem die Behörde andere messen wird, ist, was das Gerät nach dem Drücken von Ablehnen verlässt.
+
+Mehr auf dieser Seite: die drei Millionen Benachrichtigungen von Ohio Health, die Geldbuße von 2,7 Millionen gegen ein Lieferunternehmen und die Geldbuße gegen den schottischen Gesundheitsrat.
+
+Auch auf Arabisch: النسخة العربية.

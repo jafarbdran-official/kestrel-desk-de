@@ -1,0 +1,35 @@
+---
+title: "Die Upload-Funktion war die Tür: die Montbell-Panne und vier Tage zwischen Diebstahl und Entdeckung"
+date: "2026-12-20"
+category: "Technik"
+slug: "die-upload-funktion-war-die-tur-die-montbell-panne-und"
+summary: "Am 8. Dezember teilte das japanische Unternehmen Montbell, Hersteller von Reiseausrüstung, mit, seine Website sei unbefugt aufgerufen und Kundendaten seien abgeflossen. Am 11. desselben Monats korrigierte es die Mitteilung: Die Abflüsse geschahen zweimal, der erste am 3. Dezember mit Mitgliedsdaten, der zweite am 7."
+cover: "/assets/covers/die-upload-funktion-war-die-tur-die-montbell-panne-und.webp"
+tags: ["Technik"]
+---
+
+Am 8. Dezember teilte das japanische Unternehmen Montbell, Hersteller von Reiseausrüstung, mit, seine Website sei unbefugt aufgerufen und Kundendaten seien abgeflossen. Am 11. desselben Monats korrigierte es die Mitteilung: Die Abflüsse geschahen zweimal, der erste am 3. Dezember mit Mitgliedsdaten, der zweite am 7. Dezember mit einem Teil der Kartendaten, so die Mitteilung des Unternehmens und die Zusammenfassung der japanischen Seite Sokufo vom 16. Dezember. Die genannte Zahl liegt bei rund 4,39 Millionen Datensätzen, die nach Entfernen von Dopplungen etwa 3,12 Millionen Personen entsprechen.
+
+Die vom Unternehmen genannte Ursache ist der Teil, der Aufmerksamkeit verdient: eine Schwachstelle in der Upload-Funktion der Website. Diese Funktion ist kein Beiwerk, sondern notwendig in einem Laden, der Versicherungen, Reiseprogramme und Sonderbestellungen verkauft, weil der Kunde ein Dokument oder ein Foto senden muss. Zugleich ist sie die einzige Stelle der Website, an der ein Besucher eine Datei auf die Festplatte des Servers schreibt, und das heißt: Die Grenze zwischen «Inhalt» und «Code» wird zu einer Frage der Konfiguration, nicht der Absicht.
+
+Die technische Bedingung, die diese Art von Schwachstelle wiederkehren lässt, ist einfach: Der Server muss entscheiden, ob die hochgeladene Datei ein Bild oder ein Dokument ist, er muss entscheiden, wo sie gespeichert wird, und er muss entscheiden, ob sie ausgeführt werden kann. Wird die Datei in einem Ordner gespeichert, in dem der Server ihren Inhalt ausführen kann, oder wird ein Dateityp angenommen, der nicht erwartet wurde, wird aus dem Hochladen eine Ausführung. Das Unternehmen veröffentlichte keine technischen Einzelheiten zur Form der Schwachstelle, und dieser Mangel hindert andere daran zu wissen, ob sie betroffen sind.
+
+Der Zeitablauf ist das zweite Kapitel des Vorfalls. Laut der Zusammenfassung entdeckte das Unternehmen den unbefugten Zugriff am 7. Dezember, doch der erste Abfluss war am 3. Es vergingen also vier Tage zwischen dem Abfluss der Daten und seiner Entdeckung, und der zweite Abfluss geschah am Tag der Entdeckung selbst, was bedeutet: Der Angreifer war noch aktiv, während das Unternehmen mit der Untersuchung begann.
+
+Die Gruppe, die glaubt, nicht auf der Liste zu stehen, ist hier die wichtigste. Die Mitteilung nennt als Betroffene alle, die zwischen dem 1. Oktober 2015 und dem 3. Dezember 2026 Mitglied im «Montbell-Club» waren, und alle, die auf der Website einen Antrag oder eine Handlung vorgenommen haben. Das schließt jene ein, die es über das Portal Furusato Nozei taten, das japanische System lokaler Steuerspenden, bei dem der Spender seine Daten angibt, um Geschenke ländlicher Gemeinden zu erhalten. Die Folge ist, dass Gemeinden wie Happo und Oyama Warnungen an ihre Einwohner veröffentlichten, obwohl die Daten nicht aus den Systemen der Gemeinden stammen, sondern aus einem privaten Laden.
+
+Was abfloss, verdient Details, weil es die Art des nächsten Risikos bestimmt. Laut der Mitteilung umfasst es Name, Anschrift, Telefon, Geschlecht, Geburtsdatum, E-Mail-Adresse, Kundennummer, Anmeldekennung, Punktestand und das Passwort in nicht umkehrbarem Format. Für Antragsteller von Furusato Nozei umfasst es außerdem die im Melderegister eingetragene Anschrift. Zu den Karten erklärt das Unternehmen, es speichere weder die vollständige Nummer noch die Sicherheitsnummer, und abgeflossen seien die ersten zwei Ziffern, die letzten drei oder vier und das Ablaufdatum.
+
+Der Punkt zu den Passwörtern ist praktisch der wichtigste, weil er Menschen betrifft, die der Laden nicht betrifft. Ein in nicht umkehrbarem Format gespeichertes Passwort lässt sich nicht direkt lesen, aber erraten, wenn es schwach ist, und daneben steht eine E-Mail-Adresse. Wer dasselbe Passwort für sein Postfach oder einen anderen Laden nutzt, wird Ziel einer Kette, die bei einem Reiseausrüster beginnt und beim eigenen Bankkonto endet.
+
+Das Unternehmen kündigte Maßnahmen an, die man als Eingeständnis lesen sollte: Die Zwei-Faktor-Authentifizierung wurde Pflicht, nachdem sie freiwillig war, die Mindestlänge des Passworts stieg von acht auf zwölf Zeichen, alle Nutzer wurden abgemeldet, wer eine Karte hinterlegt hat, muss seine Daten neu eingeben, und ein großer Teil der Website blieb gesperrt, nachdem am 18. Dezember der Laden und ein Teil der Kontoseite wieder geöffnet wurden. Jede dieser Maßnahmen hätte es vor dem Vorfall geben können, und ihr Preis war bekannt.
+
+Die Entscheidung, die ein Verantwortlicher eines Onlineshops braucht, lässt sich in fünf Schritten fassen. Erstens: jede Funktion erfassen, die eine Datei vom Besucher annimmt, denn das sind die Schreibpunkte auf dem Server. Zweitens: sicherstellen, dass Dateien dort gespeichert werden, wo nichts ausgeführt wird, und dass erlaubte Typen durch eine Liste bestimmt sind, nicht durch eine allgemeine Regel. Drittens: überwachen, was den Server verlässt, nicht nur was hereinkommt, denn der Abfluss von vier Millionen Datensätzen ist kein stilles Ereignis, wenn jemand hinsieht. Viertens: die Zwei-Faktor-Authentifizierung vor dem Vorfall zur Pflicht machen, nicht danach. Fünftens: dass der Laden nach der Behebung klar erklärt, welcher Art die Schwachstelle war, denn sie zu verbergen lässt andere Läden im selben Dunkel.
+
+Es gibt eine Lehre über kleine Gemeinden. Ein Spendenportal eines privaten Ladens wurde zum Weg zu den Daten der Einwohner einer Gemeinde, und die Gemeinde hat keinen Vertrag mit dem Laden und weiß nicht, wie er ihre Daten speichert. Das ist ein Muster, das sich wiederholt: Eine kleine öffentliche Stelle nutzt eine private Plattform, um Bürgerdaten zu erheben, und ist dann zur Meldung verpflichtet und unfähig zu kontrollieren.
+
+Was unbekannt bleibt: ob die abgeflossenen Passwörter genutzt wurden, ob jemand die Ursache der Schwachstelle genau kennt und wie viele Antragsteller von Furusato Nozei betroffen sind. Fest steht, dass eine Upload-Funktion der Einstieg war, dass vier Tage zwischen Diebstahl und Entdeckung vergingen, dass Maßnahmen, die vor dem Vorfall hätten bestehen können, danach Pflicht wurden und dass Daten ländlicher Gemeinden in einem privaten Laden gespeichert waren.
+
+Mehr auf dieser Seite: die Geldbuße von 2,7 Millionen gegen ein Lieferunternehmen, die acht Lücken von MiCollab und die Hintertür in den Routern.
+
+Auch auf Arabisch: النسخة العربية.
