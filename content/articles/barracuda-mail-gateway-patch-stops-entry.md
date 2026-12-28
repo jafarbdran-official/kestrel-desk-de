@@ -2,7 +2,7 @@
 title: "Barracuda schließt eine Lücke im Mail-Gateway: Der Patch stoppt den Eintritt, nicht den Eindringling"
 date: "2026-12-19"
 category: "Schwachstellen"
-slug: "blog-post_19"
+slug: "barracuda-mail-gateway-patch-stops-entry"
 summary: "Am 18. Dezember kündigte Barracuda Networks ein Sicherheitsupdate für die Appliance Email Security Gateway (ESG) an, das eine in echten Angriffen ausgenutzte Schwachstelle schließt, geführt als CVE-2026-151754 und gemeldet von Mandiant."
 cover: "/assets/covers/blog-post_19.webp"
 tags: ["Barracuda", "Mail-Gateway", "CVE-2026-151754", "Ausnutzung", "Patches"]
