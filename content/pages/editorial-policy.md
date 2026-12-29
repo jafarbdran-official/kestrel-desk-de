@@ -22,7 +22,7 @@ Die nicht-arabischen Ausgaben werden maschinell aus dem arabischen Text überset
 
 Ist ein veröffentlichter Artikel falsch, wird der Artikel selbst korrigiert und die Korrektur mit Datum am Ende vermerkt. Artikel werden nicht gelöscht und nicht stillschweigend umgeschrieben. Bei einem wesentlichen Fehler steht ein Hinweis am Anfang.
 
-Fehler melden: <a href="/p/contact.html">Kontakt</a> mit Link zum Artikel und Beschreibung des Fehlers.
+Fehler melden: [Kontakt](/p/contact.html) mit Link zum Artikel und Beschreibung des Fehlers.
 
 <h2>Bilder</h2>
 

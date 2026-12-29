@@ -12,4 +12,4 @@ Er schreibt hier über Datenlecks, Schwachstellen, Ransomware, Datenschutzpoliti
 
 Dies ist die deutsche Ausgabe seiner Nachrichtenseite. Sie wird aus dem arabischen Original übersetzt, das bei Abweichungen maßgeblich ist. Er ist Mitglied der Internationalen Journalisten-Föderation (IFJ).
 
-Für Korrespondenz und Korrekturen: <a href="/p/contact.html">Kontakt</a>.
+Für Korrespondenz und Korrekturen: [Kontakt](/p/contact.html).
