@@ -10,7 +10,7 @@ Diese Website ist eine Nachrichtenplattform, die auf Informationssicherheit und 
 
 **Art der Inhalte:** Die veröffentlichten Materialien sind Nachrichten- und Aufklärungsinhalte. Sie gelten nicht als verbindliche Sicherheits-, Rechts- oder Technikberatung und sollten nicht als Ersatz für die Prüfung durch einen Fachmann in Ihrem Fall dienen.
 
-**Richtigkeit und Korrekturen:** Wir prüfen Informationen vor der Veröffentlichung und nennen die Originalquellen. Bei einem Fehler korrigieren wir ihn im Artikel selbst und weisen auf die Korrektur hin. Fehler melden an: jfrbdran@gmail.com.
+**Richtigkeit und Korrekturen:** Wir prüfen Informationen vor der Veröffentlichung und nennen die Originalquellen. Bei einem Fehler korrigieren wir ihn im Artikel selbst und weisen auf die Korrektur hin. Fehler melden an: contact@jafarbdran.com.
 
 **Externe Links:** Die Website enthält Links zu anderen Websites, und wir übernehmen keine Verantwortung für deren Inhalte oder Richtlinien.
 
@@ -18,4 +18,4 @@ Diese Website ist eine Nachrichtenplattform, die auf Informationssicherheit und 
 
 **Änderung der Bedingungen:** Diese Bedingungen können bei Bedarf aktualisiert werden, und es gilt die hier veröffentlichte Fassung.
 
-**Kontakt:** jfrbdran@gmail.com
+**Kontakt:** contact@jafarbdran.com
