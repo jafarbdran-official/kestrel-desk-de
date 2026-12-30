@@ -1,6 +1,6 @@
 ---
 title: "PaperCut schließt sieben Lücken, die auf internetexponierten Druckservern ausgenutzt wurden"
-date: "2026-12-30"
+date: "2026-12-30T09:56:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "papercut-seven-zero-days-print-servers"
 summary: "PaperCut hat am 29. Dezember zwei Sicherheitsupdates veröffentlicht, 26.0.8 und 25.0.15, die sieben Schwachstellen schließen, die Angreifer auf exponierten Druckservern tatsächlich genutzt haben. Im"
