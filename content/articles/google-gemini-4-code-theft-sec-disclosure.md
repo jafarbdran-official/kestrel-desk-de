@@ -1,12 +1,24 @@
 ---
 title: "Google bestätigt: Code von Gemini 4 aus dem Testlabor gestohlen"
 date: "2026-12-30"
+updated: "2026-12-30T10:50:00+03:00"
 category: "Unternehmenssicherheit"
 slug: "google-gemini-4-code-theft-sec-disclosure"
 summary: "Eine Meldung an die US-Börsenaufsicht SEC beschreibt, wie ein Angreifer über eine Schwachstelle im Zusammenhang mit einem Mitarbeiter-Zugangsnachweis zwischen dem 24. und 25. Dezember in eine Cloud-Testumgebung eindrang und Kopien des Codes zweier öffentlich verfügbarer Gemini-Modelle erbeutete. Google erklärt, Kunden- und Nutzerdaten seien nicht betroffen, und nennt weder die Menge des erbeuteten Codes noch den Urheber."
 cover: "/assets/covers/google-gemini-4-code-theft-sec-disclosure.webp"
 tags: ["Google", "Gemini 4", "Datendiebstahl", "Mitarbeiter-Zugang", "SEC", "künstliche Intelligenz", "Quellcode", "Alphabet"]
 ---
+Aktualisierung, 30. Dezember 2026:
+
+Google erklärte am Dienstag, dem 29. Dezember, ein Eindringling habe Kopien des Codes zweier seiner neuesten KI-Modelle erbeutet, Gemini 4 Hydrogen und Gemini 4 Carbon, nach einem Angriff auf eine separate Cloud-Testumgebung am 24. und 25. Dezember. Die BBC berichtete, die Agentur AFP nannte Details aus dem Firmenblog von Heather Adkins, Vizepräsidentin für Sicherheitstechnik, und Chris Betz, Informationssicherheitschef von Google Cloud.
+
+Laut Erklärung nutzte der Angreifer eine Schwachstelle im Zusammenhang mit einem Mitarbeiter-Zugangsdatum wie einem Passwort, um in die Testumgebung zu gelangen; die Sicherheitsteams kappten den Zugang, und es gebe keine Hinweise auf Manipulation eines Modells oder unbefugten Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Google arbeite mit dem FBI zusammen, der Vorfall sei Teil „einer Reihe von Versuchen“, den Code eigener und fremder Modelle zu erlangen, zu destillieren oder zu stehlen.
+
+Der wichtigste Satz ist der, der fehlt: Das Unternehmen sagte nicht, ob auch die Gewichte der Modelle kopiert wurden. Der Unterschied ist grundlegend, denn Code ist der Bauplan der Fabrik, die Gewichte sind die Fabrik selbst, das im Training erworbene Wissen. AFP zitierte einen früheren britischen Sicherheitsbeamten, mit den Gewichten ließen sich Schutzmechanismen entfernen, eine Fähigkeit, die die Welt so nicht gesehen habe. Zitiert wurde auch Sella Nevo, früher bei Google und Gründungsdirektor des RAND-Zentrums für KI und Sicherheit: Der Vorfall sei ernst, und die Ungewissheit über die Gewichte und den Urheber mache ihn schlimmer.
+
+Die technische Voraussetzung war kein Fehler im Modell, sondern an der Grenze zwischen Umgebungen: Die Testumgebung ist von der Produktion getrennt, enthält aber vollständige Codekopien, und Ingenieure gehen täglich hinein, sodass ein einziges Mitarbeiter-Zugangsdatum die Trennung bricht. Getrennte Umgebungen bedeuten nichts, wenn dasselbe Konto in beiden gilt.
+
+Der Fall fällt in eine Welle KI-gesteuerter Angriffe und in einen unmittelbar politischen Moment: Die großen KI-Firmen sind für Februar zu einer Anhörung im Kongress geladen, und der neue Vorsitzende des Energie- und Handelsausschusses des Repräsentantenhauses kündigte sie am selben Tag an.
 
 In einer förmlichen Meldung an die US-Börsenaufsicht SEC hat Alphabet, die Muttergesellschaft von Google, eingeräumt, dass ein Angreifer zwischen dem 24. und 25. Dezember Zugang zu einer eigenständigen Cloud-Testumgebung erlangte, in der Gemini-Modelle gehostet werden, und Kopien des Codes zweier öffentlich verfügbarer Modelle erbeutete: Gemini 4 Hydrogen und Gemini 4 Carbon. Die Meldung wurde am Dienstag, dem 29. Dezember, unter Punkt 1.05 des Formulars 8-K eingereicht, der für wesentliche Cybersicherheitsvorfälle vorgesehen ist. Am selben Tag veröffentlichte Google einen Beitrag im Sicherheitsblog, verfasst von Heather Adkins, Vizepräsidentin für Sicherheitstechnik, und Chris Betz, Sicherheitschef von Google Cloud.
 
