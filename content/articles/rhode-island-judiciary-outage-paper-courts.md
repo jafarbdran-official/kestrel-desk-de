@@ -1,0 +1,33 @@
+---
+title: "Rhode Island: Als das Gerichtssystem ausfiel, kehrte die Justiz zu Papier und Fax zurück"
+date: "2026-12-31T21:02:56+03:00"
+category: "أمن الشركات"
+slug: "rhode-island-judiciary-outage-paper-courts"
+summary: "Der Vorfall begann am Sonntag, dem 27. Dezember: Die Website der Justiz von Rhode Island, die E-Mail-Dienste, das elektronische Einreichungssystem und das öffentliche Fallportal waren außer Betrieb, ebenso die Plattform für die Kommunikation mit Geschworenen. Die Präsidentin des"
+cover: "/assets/covers/rhode-island-judiciary-outage-paper-courts.webp"
+tags: ["Rhode Island", "Gerichte", "Systemausfall", "Geschäftskontinuität", "elektronische Einreichung", "Gerichtsakten", "Vereinigte Staaten"]
+---
+
+Der Vorfall begann am Sonntag, dem 27. Dezember: Die Website der Justiz von Rhode Island, die E-Mail-Dienste, das elektronische Einreichungssystem und das öffentliche Fallportal waren außer Betrieb, ebenso die Plattform für die Kommunikation mit Geschworenen. Die Präsidentin des Obersten Gerichtshofs des Bundesstaates erließ eine Anordnung, die Gerichtstermine bis zum 6. Januar aussetzt, für Oberstes Gericht, Obergericht, Familiengericht, Bezirksgericht und das Gericht für Arbeitsunfallentschädigung, nicht aber für das Verkehrsgericht.
+
+Ein Sprecher der Justiz erklärte, die Gerichte seien und blieben offen für Eilsachen sowie für Angelegenheiten, die Freiheitsrechte und öffentliche Sicherheit betreffen, und Bundesbehörden sowie Experten aus der Privatwirtschaft seien an der Wiederherstellung beteiligt. Der Bundesstaat machte keine Angaben dazu, ob ein Ransomware-Angriff vorliegt, und bis Mittwoch hatte keine Gruppe die Verantwortung übernommen.
+
+Das Wichtigste an dem Vorfall ist nicht, was ausfiel, sondern was weiterlief. Einem von Rhode Island Current am 31. Dezember zitierten Straf- und Familienrechtler zufolge werden die Papierakten weiterhin beim Bezirksgericht geführt, können Mitarbeiter Termine auf Papierlisten ansetzen und Strafanzeigen handschriftlich vermerken, halten Telefone die Anwälte in Kontakt mit den Gerichten, und das Faxgerät tut noch seinen Dienst, wenn es durchkommt. Kevin Hagan sagte, es «bringt uns fast dorthin zurück, wo wir vor der elektronischen Einreichung waren», und korrigierte sich dann: «nicht so weit zurück».
+
+Das ist die eigentliche Frage bei jedem solchen Vorfall: nicht ob etwas gestohlen wurde, sondern was mit den Menschen geschieht, deren Leben von dem ausgefallenen System abhängt. Gerichte sind keine Bank, die zwei Tage schließen kann. Dort sitzen Inhaftierte, deren Verfahren anstehen, Kinder, deren Unterbringung überprüft wird, Schutzanordnungen, die auslaufen, und Fristen, die nicht auf ein Netz warten. Zu sagen, die Gerichte seien für Notfälle offen, heißt nicht, dass jeder, der sie braucht, sie erreicht.
+
+Die technische Voraussetzung ist tiefer als eine einzelne Schwachstelle. Ein Gericht hängt an einem Stapel: E-Mail ist bei den meisten Angriffen der Einstieg und zugleich der Melde- und Koordinationskanal, wenn ein Angriff trifft. Fällt die E-Mail, fällt der Reaktionsweg mit. Das Fallverwaltungssystem ist zudem das Verzeichnis von Gewahrsam, Anordnungen und Terminen, und wenn es steht, steht nicht Verwaltungsarbeit, sondern die Fähigkeit zu wissen, wer inhaftiert ist und auf welcher Grundlage. Das Gefährlichste ist, dass das System, das den Angriff sichtbar macht, dasselbe ist, das ihn trägt.
+
+Rhode Island Current berichtete, die IT-Behörde des Staates habe nach dem Angriff vom 27. Dezember ihre Netzverbindung zur Justiz gekappt. Das ist der richtige Schritt, zeigt aber auch, dass die Justiz mit einem größeren institutionellen Netz verbunden war und die Trennung nach dem Vorfall erfolgte, nicht davor. Isolierung nach einem Angriff ist späte Isolierung, weil sie annimmt, der Angreifer habe die Brücke nicht vorher überquert.
+
+Die Daten der Gerichte gehören zu den sensibelsten, die eine Institution hält: Familienverfahren, Jugendliche, psychiatrische Unterlagen, Namen von Informanten, Angaben zu Opfern. Deshalb ist Hagans Frage, ob vertrauliche Informationen kompromittiert wurden, die richtige, doch die Antwort kommt spät, denn eine Institution, die noch nicht weiß, welche ihrer Systeme tatsächlich kompromittiert und welche vorsorglich abgeschaltet wurden, kann nicht wissen, was hinausging.
+
+Der Kontext verschärft die Sorge. Im September gab ein Angriff auf das Gerichtssystem von Arizona Daten von mehr als 1,3 Millionen Menschen preis, darunter Tausende Kinder in Pflegefamilien. Zu Thanksgiving lagen die Systeme des Bezirksgerichts von Cook County in Illinois wochenlang danieder. Vor einem Jahr erlitt die Regierung von Rhode Island selbst einen breiten Ransomware-Angriff mit Folgen für wichtige Dienste. Die heute angegriffene Institution hatte diese Lehre vor einem Jahr gelernt, und ihre Systeme fielen dennoch aus.
+
+Wer ist also tatsächlich betroffen? Nicht, wer glaubt, das betreffe nur den Staat. Betroffen sind alle mit einem Verfahren, einem Termin oder einer Schutzanordnung in diesem System, alle über eine ausgefallene Plattform als Geschworene Geladenen und alle, deren Verfahren auf eine Entscheidung warten, die auf einem unerreichbaren Aktenbestand beruht. In Sicherheit wiegt sich, wer sagt, seine Daten interessierten niemanden, während eine einzige Familienakte gefährlicher sein kann als ein Bankkonto.
+
+Die Entscheidung des Verteidigers in einer Justizinstitution beginnt vor dem Vorfall, mit drei Schritten. Erstens eine Papier- oder lokale Kopie des Minimums, das nicht stehen darf: Listen Inhaftierter, Eiltermine, Schutzanordnungen, mit einem Verfahren, das festlegt, wer sie druckt, wann und wer sie trägt. Zweitens das Netz der Gerichte vom größeren Regierungsnetz mit einer Mauer trennen, die sich nur für einen konkreten Bedarf öffnet, denn die Brücke, die alle verbindet, trägt einen Angriff zu allen. Drittens eine akzeptable Grenze festlegen, wie lange Akten nicht verfügbar sein dürfen, und den Plan darauf bauen, denn eine gerichtliche Entscheidung wartet keine Woche.
+
+Auch den Institutionen in der Region sei gesagt: Ein Plan, der in einer Akte liegt und nie geübt wird, ist kein Plan. Gerichte, die Sicherheitsnotfälle einmal im Jahr mit dem Szenario «Stromausfall» proben, wissen nicht, wie sie sich verhalten, wenn die Akte selbst der Notfall ist. Der wirkliche Test ist eine Frage: Wenn die Systeme an einem Sonntagmorgen ausfielen, weiß der Geschäftsstellenbeamte vor Mittag, was zu tun ist?
+
+Beschreibung (Stil 2, ohne Text der Quelle, nur das Logo): ein klassischer Gerichtsflur mit Steinsäulen, geschlossenen Holztüren und kaltem Tageslicht, ohne Personen und ohne Logos.
