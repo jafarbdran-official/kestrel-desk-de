@@ -1,12 +1,20 @@
 ---
 title: "PaperCut schließt sieben Lücken, die auf internetexponierten Druckservern ausgenutzt wurden"
 date: "2026-12-30T09:56:00+03:00"
+updated: "2026-12-31T15:58:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "papercut-seven-zero-days-print-servers"
 summary: "PaperCut hat am 29. Dezember zwei Sicherheitsupdates veröffentlicht, 26.0.8 und 25.0.15, die sieben Schwachstellen schließen, die Angreifer auf exponierten Druckservern tatsächlich genutzt haben. Im"
 cover: "/assets/covers/papercut-seven-zero-days-print-servers.webp"
 tags: ["PaperCut", "ausgenutzte Lücken", "Druckserver", "Codeausführung", "Rechteausweitung", "künstliche Intelligenz", "Patches"]
 ---
+Aktualisierung, 31. Dezember 2026:
+
+Die US-Cybersicherheitsbehörde CISA nahm am 30. Dezember vier PaperCut-Schwachstellen (NG/MF) in ihren Katalog bekanntermaßen ausgenutzter Schwachstellen auf und setzte den 2. Januar 2027 als Frist zur Behebung. Es handelt sich um: eine schwache Authentifizierung in der Release-Station-XML-RPC-Funktion, die einem nicht authentifizierten Angreifer ein gültiges Token verschafft (9,3); unzureichende Granularität der Zugriffskontrolle in einer externen API, die einem authentifizierten Nutzer mit geringen Rechten das Ändern geschützter Sicherheitseinstellungen erlaubt (7,1); externe Steuerung eines Dateipfads, die das Schreiben an Orte erlaubt, an denen das Application-Server-Konto schreiben darf (5,9); und Deserialisierung nicht vertrauenswürdiger Daten, die Codeausführung mit Rechten des Application Servers ermöglicht (9,2). Die letzten beiden betreffen nur MF-Instanzen.
+
+PaperCut veröffentlichte den Patch für die erste am 10. Dezember, die übrigen diese Woche. Das Unternehmen erklärte, es kenne eine kleine Zahl von Angriffen auf aus dem Internet erreichbare Server, und forderte, sofort zu aktualisieren oder die Internetexposition zu begrenzen und den Server bis Abschluss des Patchings zu trennen.
+
+Genannt wurden prüfenswerte Indikatoren: unbekannte Konten oder Namen, die Administratoren nachahmen, schnell angelegte und gelöschte Konten, unerwartete Änderungen an Administratorrechten, unbekannte Scan-Aktionen und Einstellungen, unerwartete Plug-ins im Verzeichnis server/lib-ext, eine fehlende, verkürzte oder veränderte server.log sowie unerklärte Dienstneustarts. Für alle, die noch nicht gepatcht haben, ist aus einer Warnung von gestern eine Frist in zwei Tagen geworden.
 
 PaperCut hat am 29. Dezember zwei Sicherheitsupdates veröffentlicht, 26.0.8 und 25.0.15, die sieben Schwachstellen schließen, die Angreifer auf exponierten Druckservern tatsächlich genutzt haben. Im Bulletin schreibt das Unternehmen, die Angriffe hätten bis zu vier Lücken zu einer Kette verbunden, um Codeausführung auf dem Anwendungsserver zu erreichen, und es kenne eine kleine Zahl von Angriffen vor der Veröffentlichung, eine spätere Welle sei nicht bestätigt.
 
