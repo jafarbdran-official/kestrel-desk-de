@@ -1,7 +1,7 @@
 ---
 title: "Von MTN zu Zain Syrien: Was sich ab dem 1. Januar auf den Handys von 6,3 Millionen Kunden tatsächlich ändert"
 date: "2026-12-31"
-category: ""
+category: "أخبار تقنية"
 slug: "mtn-zain-syria-network-rebrand"
 summary: "Zain Syrien hat die Verwaltung des MTN-Syrien-Netzes übernommen, nachdem Lizenzgebühren von 747 Millionen Dollar gezahlt wurden. Der Betrieb startet am 1. Januar 2027 unter dem vorläufigen Code «417-02» vor dem Markenstart; SIM-Karten, Guthaben und Pakete bleiben laut Unternehmen unverändert."
 cover: "/assets/covers/mtn-zain-syria-network-rebrand.webp"
