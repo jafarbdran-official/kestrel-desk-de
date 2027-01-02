@@ -1,12 +1,22 @@
 ---
 title: "Schlüssel, die ohne Passwort in Ihren Tenant gelangen: Eine mandantenübergreifende Lücke in der Foxit-Konsole öffnete Microsofts Türen für deren Kunden"
 date: "2027-01-01T11:05:42+03:00"
+updated: "2027-01-02T12:06:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "foxit-admin-console-cross-tenant-entra-secrets"
 summary: "Foxit teilte am 31. Dezember mit, Kunden über einen Sicherheitsvorfall zu informieren, der Foxit-Systeme einschließlich der Foxit Admin Console betrifft, dass Angreifer auf bestimmte Kundenintegrationseinstellungen und Zugangsdaten zugegriffen haben und dass der volle Umfang unte"
 cover: "/assets/covers/foxit-admin-console-cross-tenant-entra-secrets.webp"
 tags: ["Foxit", "Entra ID", "mandantenübergreifende Lücke", "Client-Geheimnisse", "Single Sign-on", "Verzeichnissynchronisierung", "Lieferkette", "Microsoft 365", "Cloud", "Huntress"]
 ---
+Aktualisierung, 2. Januar 2027
+
+Am 1. Januar erweiterte Foxit den Umfang des am 31. Dezember gemeldeten Vorfalls. Nachdem die Foxit Admin Console das erklärte betroffene System gewesen war, teilte das Unternehmen mit, die Untersuchung habe unbefugte Aktivitäten in Foxit eSign, Foxit Account und bestimmten internen Systemen festgestellt, und der Vorfall sei „noch nicht vollständig eingedämmt“.
+
+Die veröffentlichten Zahlen sind völlig neu. Anmeldekonfigurationen von rund 11.000 Kundenorganisationen könnten abgerufen worden sein, und schätzungsweise 4.500 bis 5.000 davon könnten Zugangsdaten von Identitätsanbietern offengelegt haben. Mindestens 114 Organisationen haben tatsächliche oder versuchte Nutzung der Zugangsdaten gemeldet. Bei eSign wurden 920 Konten abgerufen, etwa 889 davon Testkonten, und die Untersuchung bestätigte 52 unbefugte Dokumentdownloads aus internen Testkonten von Foxit, die keine Kundeninformationen enthielten, sowie die bestätigte unbefugte Nutzung eines API-Zugangsdatensatzes.
+
+Möglicherweise betroffen sind laut Mitteilung: Kundennamen und E-Mail-Adressen, Integrationszugangsdaten für Microsoft, Google, Okta und andere Identitätsanbieter, API-Schlüssel bestimmter Dienste, Anmeldetoken von Foxit Account und Kundendokumente in bestimmten eSign-Konten. Das Unternehmen prüft, ob Passwörter abgerufen wurden, bestätigt aber bisher, dass keine Passwörter von eSign und eSign Genie kompromittiert wurden.
+
+Für Kunden hat sich praktisch geändert: Ein Passwortwechsel genügt nicht und macht bereits ausgegebene Token nicht ungültig, und es können API-Schlüssel im Einsatz sein, von deren Existenz niemand weiß. Verlangt werden: alle Client-Secrets der Verzeichnissynchronisierung in Entra löschen, auch ältere und Ersatz-Secrets, kein neues anlegen und die Synchronisierung nicht fortsetzen, bis Foxit es bestätigt; die Single-Sign-on-Konfiguration mit dem Administrator des Identitätsanbieters prüfen; eSign-API-Schlüssel widerrufen und ersetzen; Anmelde- und Prüfprotokolle vor dem Ablauf exportieren und auf unerwartete Zugriffe prüfen, einschließlich der bekannten Angreiferadresse, ohne die Prüfung darauf zu beschränken.
 
 Foxit teilte am 31. Dezember mit, Kunden über einen Sicherheitsvorfall zu informieren, der Foxit-Systeme einschließlich der Foxit Admin Console betrifft, dass Angreifer auf bestimmte Kundenintegrationseinstellungen und Zugangsdaten zugegriffen haben und dass der volle Umfang untersucht wird. In der Mitteilung heißt es, das Unternehmen habe am 29. Dezember um 14:52 Pacific Time ungewöhnliche Aktivität in der Konsole erkannt, die Bedrohungsakteuren zugeordnet wurde, die Untersuchung habe die Aktivität mit einem separaten Aufklärungsvorfall vom 24. November verbunden, die Angreifer hätten eine mandantenübergreifende Autorisierungslücke ausgenutzt, um an Integrationseinstellungen und Zugangsdaten einiger Kunden zu gelangen, und es seien auch unbefugte Anmeldungen bei Microsoft-Entra-ID-Anwendungen beobachtet worden. Bislang gebe es keine Hinweise darauf, dass Angreifer sich direkt in der Admin Console eines betroffenen Kunden angemeldet hätten.
 
