@@ -2,6 +2,7 @@
 title: "Kaspersky entdeckt HiveMind: ein neues bösartiges Plugin im Arbeitsspeicher in einer Spionagekampagne gegen Russland und Belarus"
 date: "2026-12-08"
 category: "Schwachstellen"
+sections: ["Cyberkrieg"]
 slug: "kaspersky-hivemind-plugin"
 summary: "Forscher von Kaspersky entdeckten ein neues, bislang unbekanntes Plugin namens HiveMind und verknüpften drei Hintertüren mit einer Spionagekampagne gegen Einrichtungen in Russland und Belarus, so Security Affairs."
 cover: "/assets/covers/kaspersky-hivemind-plugin.webp"
