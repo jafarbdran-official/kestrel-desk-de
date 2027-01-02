@@ -2,6 +2,7 @@
 title: "Strom zuerst: Wie der Krieg Irak, Syrien und Libanon erreichte, bevor irgendein dokumentierter Cyberangriff"
 date: "2027-01-02T17:04:43+03:00"
 category: "أمن الشركات"
+sections: ["Cyberkrieg"]
 slug: "iran-war-iraq-syria-lebanon-telecom-power-internet"
 summary: "Am 2. Januar teilten die Ministerien für Elektrizität und natürliche Ressourcen der Regionalregierung Kurdistans mit, Dana Gas habe die Produktion wegen des wieder aufgeflammten US-israelischen Kriegs gegen Iran eingestellt, und der Stopp habe der Region 3.000 Megawatt Strom geko"
 cover: "/assets/covers/iran-war-iraq-syria-lebanon-telecom-power-internet.webp"
