@@ -2,6 +2,7 @@
 title: "Caspian Raven: eine Spionagekampagne gegen Energie und Verteidigung in Zentralasien und 36 Organisationen zwischen April und November"
 date: "2026-12-13"
 category: "Unternehmenssicherheit"
+sections: ["Cyberkrieg"]
 slug: "caspian-raven-eine-spionagekampagne-gegen-energie-und"
 summary: "Check Point Research hat eine Cyber-Spionagekampagne gegen Energie-, Verteidigungs-, Regierungs- und Luftfahrtorganisationen in Zentralasien und im Kaukasus aufgedeckt. Sie wird als Caspian Raven geführt, richtete sich zwischen April und Anfang November 2026 gegen 36 Organisationen und Systeme und führte in einigen Fällen zu bestätigten Netzkompromittierungen und Datendiebstahl."
 cover: "/assets/covers/caspian-raven-eine-spionagekampagne-gegen-energie-und.webp"
