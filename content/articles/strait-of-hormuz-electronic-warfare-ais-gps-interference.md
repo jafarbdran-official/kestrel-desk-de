@@ -2,6 +2,7 @@
 title: "Straße von Hormus: Warnung vor Navigationsstörungen, und Schiffe sollen die Störung selbst melden"
 date: "2027-01-02T15:01:07+03:00"
 category: "أخبار تقنية"
+sections: ["Cyberkrieg"]
 slug: "strait-of-hormuz-electronic-warfare-ais-gps-interference"
 summary: "Am 2. Januar gab die britische UKMTO, zuständig für maritime Sicherheit, eine kurze Warnung an Schiffe in der Straße von Hormus heraus: Sie sei sich „erheblicher militärischer Aktivität in der Straße von Hormus bewusst“, Seeleute müssten mit „erhöhten elektronischen Störungen rec"
 cover: "/assets/covers/strait-of-hormuz-electronic-warfare-ais-gps-interference.webp"
