@@ -2,6 +2,7 @@
 title: "Kein Server wird gebrochen, sondern eine Beziehung: wie russische Aufklärung das Signal-Konto eines finnischen Beamten übernehmen will"
 date: "2026-12-18"
 category: "Technik"
+sections: ["Cyberkrieg"]
 slug: "kein-server-wird-gebrochen-sondern-eine-beziehung-wie"
 summary: "Am 17. Dezember erklärte der finnische Nachrichtendienst, russische Dienste hätten versucht, sich die Signal-Konten finnischer Regierungsbeamter anzueignen, die in Außen- und Sicherheitspolitik arbeiten, so die Associated Press."
 cover: "/assets/covers/kein-server-wird-gebrochen-sondern-eine-beziehung-wie.webp"
