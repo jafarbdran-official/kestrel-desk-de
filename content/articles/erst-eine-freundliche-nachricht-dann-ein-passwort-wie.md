@@ -2,6 +2,7 @@
 title: "Erst eine freundliche Nachricht, dann ein Passwort: Wie TA393 eine Beziehung zu einem Ziel im Golf aufbaut, bevor es zuschlägt"
 date: "2026-12-16"
 category: "Unternehmenssicherheit"
+sections: ["Cyberkrieg"]
 slug: "erst-eine-freundliche-nachricht-dann-ein-passwort-wie"
 summary: "Am 16. Dezember veröffentlichte Proofpoint eine Untersuchung über ein Spionagecluster, das es TA393 nennt: Man habe die Aktivität von November 2025 bis September 2026 verfolgt, und sie richte sich vor allem gegen Regierungs-, Investitions- und Energieorganisationen in den Vereinigten Arabischen Emiraten und Saudi-Arabien sowie gegen Beratungsfirmen, Anwaltskanzleien und beratende Institutionen, die mit ihnen…"
 cover: "/assets/covers/erst-eine-freundliche-nachricht-dann-ein-passwort-wie.webp"
