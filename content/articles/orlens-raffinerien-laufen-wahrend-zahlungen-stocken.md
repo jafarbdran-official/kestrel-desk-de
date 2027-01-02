@@ -2,6 +2,7 @@
 title: "Orlens Raffinerien laufen, während Zahlungen stocken: wie die Systeme eines Energieriesen als Insel gebaut wurden"
 date: "2026-12-17"
 category: "Unternehmenssicherheit"
+sections: ["Cyberkrieg"]
 slug: "orlens-raffinerien-laufen-wahrend-zahlungen-stocken"
 summary: "Aktualisierung vom 20. Dezember 2026: Der polnische Digitalisierungsminister Krzysztof Gawkowski bestätigte am 18. Dezember, dass der Angriff auf Orlen ein Erpressungsangriff war und die staatlichen Sicherheitsdienste dem Unternehmen helfen, wie die Zeitung The Record und die Seite Heise berichteten."
 cover: "/assets/covers/orlens-raffinerien-laufen-wahrend-zahlungen-stocken.webp"
