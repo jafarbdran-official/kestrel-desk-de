@@ -2,6 +2,7 @@
 title: "Bereiten Sie sich auf die Möglichkeit eines Internetausfalls vor: was jetzt zu tun ist, bevor das Netz steht"
 date: "2027-01-02T17:12:37+03:00"
 category: "أخبار تقنية"
+sections: ["Cyberkrieg"]
 slug: "gulf-internet-outage-submarine-cables-preparedness"
 summary: "Während die Spannungen in der Region zunehmen, bleibt die Möglichkeit bestehen, dass Seekabel des Internets oder Telekommunikationsinfrastruktur angegriffen werden, was zu breiten Störungen der Internet- und Telekommunikationsdienste führen und sie in manchen Ländern oder Gebiete"
 cover: "/assets/covers/gulf-internet-outage-submarine-cables-preparedness.webp"
