@@ -2,6 +2,7 @@
 title: "Handala befiehlt seinen Einheiten Angriffe auf Energie, Israel erhöht die Bereitschaft und sagt, KI habe die Gleichung verändert"
 date: "2027-01-02T16:01:41+03:00"
 category: "أمن الشركات"
+sections: ["Cyberkrieg"]
 slug: "handala-cyber-threats-energy-infrastructure-ai-warning"
 summary: "Am 1. Januar, Stunden nachdem das US-Zentralkommando erklärt hatte, es habe „großangelegte Kampfoperationen“ gegen die iranische Revolutionsgarde eingeleitet, veröffentlichte die iranisch verbundene Gruppe Handala auf ihrem Telegram-Kanal eine Nachricht an „ihre in der gesamten A"
 cover: "/assets/covers/handala-cyber-threats-energy-infrastructure-ai-warning.webp"
