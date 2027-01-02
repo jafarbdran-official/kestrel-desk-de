@@ -2,6 +2,7 @@
 title: "Wenn der Wert einer Intrusion in Tagen gemessen wird: wie die philippinische Küstenwache zum Ziel von Spionage wurde, die Planung in Echtzeit mitliest"
 date: "2026-12-15"
 category: "Unternehmenssicherheit"
+sections: ["Cyberkrieg"]
 slug: "wenn-der-wert-einer-intrusion-in-tagen-gemessen-wird"
 summary: "Am 14. Dezember berichtete der Philippine Star über die Ergebnisse einer Untersuchung eines Cybersicherheitsunternehmens: Eine China-verbundene Spionageoperation habe Organisationen in mindestens 23 Ländern ins Visier genommen, die philippinische Küstenwache habe mehr Hacking-Befehle erhalten als jedes andere identifizierte Opfer, und gesucht worden seien Dokumente über Einsätze im Westphilippinischen Meer und über…"
 cover: "/assets/covers/wenn-der-wert-einer-intrusion-in-tagen-gemessen-wird.webp"
