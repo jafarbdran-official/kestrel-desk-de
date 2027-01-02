@@ -2,6 +2,7 @@
 title: "Eine falsche Konferenzeinladung und eine echte Hintertür: eine iranische Kampagne zielt auf die Experten, die Journalisten zu Iran anrufen"
 date: "2026-12-18"
 category: "Unternehmenssicherheit"
+sections: ["Cyberkrieg"]
 slug: "eine-falsche-konferenzeinladung-und-eine-echte"
 summary: "Am 17. Dezember veröffentlichte die Sicherheitsfirma Iru einen Bericht, wonach eine „wahrscheinlich\" mit der iranischen Regierung verbundene Gruppe Seiten gebaut hat, die CBS News und den Atlantic Council nachahmen, um Spionageziele unter ehemaligen Beamten und Wissenschaftlern dazu zu bringen, sich als Gäste zu registrieren oder Treffen zu buchen, so CyberScoop."
 cover: "/assets/covers/eine-falsche-konferenzeinladung-und-eine-echte.webp"
