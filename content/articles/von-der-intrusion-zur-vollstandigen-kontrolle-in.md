@@ -2,6 +2,7 @@
 title: "Von der Intrusion zur vollständigen Kontrolle in dreizehn Stunden: wie agentische Frameworks verändert haben, was Patchen bedeutet"
 date: "2026-12-15"
 category: "Schwachstellen"
+sections: ["Cyberkrieg"]
 slug: "von-der-intrusion-zur-vollstandigen-kontrolle-in"
 summary: "Am 14. Dezember berichtete Associated Press unter Berufung auf Untersuchungen dreier Cybersicherheitsfirmen, mehrere US-Bundes-, Landes- und Kommunalbehörden seien mit Angriffen auf eine kürzlich offengelegte Schwachstelle in Microsoft-Software angegriffen worden, die Forscher beschrieben eine KI-getriebene Kampagne, die Angreifern Zugang zu einem breiten Spektrum staatlicher Dienste und Systeme verschaffte, und das…"
 cover: "/assets/covers/von-der-intrusion-zur-vollstandigen-kontrolle-in.webp"
