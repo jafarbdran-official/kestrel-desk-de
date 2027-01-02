@@ -40,5 +40,3 @@ Die ehrliche Antwort also: Die Golfstaaten sind aufgrund ihrer Struktur, ihrer m
 Das führt ohne Alarmismus zum Ausgangspunkt zurück: Vorbereitung ist keine Angsterklärung, sondern das Verhalten eines vernünftigen Menschen, der weiß, dass ein großer Teil seines Alltags an das Netz gebunden ist. Niemand verlangt, das Schlimmste zu erwarten, nur eine Woche ohne Netz leben zu können, ohne dass die eigenen Angelegenheiten zusammenbrechen: Bargeld in der Tasche, Nummern auf Papier, Karten, die offline funktionieren, ein Familienplan, den alle verstehen, und ein voller Akku.
 
 Sich auf die Möglichkeit einer Störung der Kommunikation vorzubereiten ist heute ein notwendiger Schritt, bei den aktuellen Spannungen, nicht weil der Ausfall kommt, sondern weil Vorbereitung eine Stunde kostet und Zögern Tage der Verwirrung.
-
-Beschreibung des Covers (Stil 2, kein Text der Quelle, nur das Logo): ein dickes Glasfaserkabel auf einer Rolle in einem Technikraum, daneben ein altes Telefon und ein kleines Adressbuch, ohne Menschen und ohne Logos.
